@@ -1,0 +1,36 @@
+# For more info on HTTP files go to https://aka.ms/vs/httpfile
+@schema= https
+@hostname= localhost
+@port= 7053
+
+
+GET {{schema}}://{{hostname}}:{{port}}/api/cities HTTP/1.1
+
+###
+GET {{schema}}://{{hostname}}:{{port}}/api/cities HTTP/1.1
+Accept: application/xml
+
+###
+
+POST {{schema}}://{{hostname}}:{{port}}/api/cities/2/poi HTTP/1.1
+Content-Type: application/json
+Accept: application/json
+
+{
+  "name": "New City",
+  "description": "A brand new city"
+}
+
+###
+
+POST {{schema}}://{{hostname}}:{{port}}/api/authentication/authenticate HTTP/1.1
+Content-Type: application/json
+
+{
+  "username": "Apeiron_007",
+  "password": "My Own Password"
+}
+
+###
+GET {{schema}}://{{hostname}}:{{port}}/api/cities/2/poi HTTP
+Authentication: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiZ2l2ZW5fbmFtZSI6IkRpdiIsImZhbWlseV9uYW1lIjoiVGl3YXJpIiwiY2l0eSI6IkRlbGhpKE5DUikiLCJuYmYiOjE3NzIyNzQ2NjMsImV4cCI6MTc3MjI3ODI2MywiaXNzIjoiaHR0cHM6Ly9sb2NhbGhvc3Q6NzA1MyIsImF1ZCI6ImNpdHlJbmZvQVBJIn0.DTuRDI262wPo5EgX3uY-i7i5fZV6wF1Erl0-21TP4xY

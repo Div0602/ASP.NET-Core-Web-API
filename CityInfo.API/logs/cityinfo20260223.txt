@@ -1,0 +1,1575 @@
+2026-02-23 22:03:19.495 +05:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2026-02-23 22:03:21.102 +05:30 [DBG] Hosting starting
+2026-02-23 22:03:22.387 +05:30 [INF] Now listening on: https://localhost:7053
+2026-02-23 22:03:22.395 +05:30 [INF] Now listening on: http://localhost:5171
+2026-02-23 22:03:22.402 +05:30 [DBG] Loaded hosting startup assembly CityInfo.API
+2026-02-23 22:03:22.410 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.ApiEndpointDiscovery
+2026-02-23 22:03:22.418 +05:30 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2026-02-23 22:03:22.424 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2026-02-23 22:03:22.428 +05:30 [DBG] Connection id "0HNJIV51AQLK5" received FIN.
+2026-02-23 22:03:22.428 +05:30 [DBG] Connection id "0HNJIV51AQLK4" received FIN.
+2026-02-23 22:03:22.467 +05:30 [DBG] Connection id "0HNJIV51AQLK4" accepted.
+2026-02-23 22:03:22.467 +05:30 [DBG] Connection id "0HNJIV51AQLK5" accepted.
+2026-02-23 22:03:22.482 +05:30 [DBG] Connection id "0HNJIV51AQLK4" started.
+2026-02-23 22:03:22.484 +05:30 [DBG] Connection id "0HNJIV51AQLK5" started.
+2026-02-23 22:03:22.571 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-02-23 22:03:22.571 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-02-23 22:03:22.845 +05:30 [DBG] Connection id "0HNJIV51AQLK4" stopped.
+2026-02-23 22:03:22.845 +05:30 [DBG] Connection id "0HNJIV51AQLK5" stopped.
+2026-02-23 22:03:22.873 +05:30 [DBG] Connection id "0HNJIV51AQLK5" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-02-23 22:03:22.873 +05:30 [DBG] Connection id "0HNJIV51AQLK4" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-02-23 22:03:22.937 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-23 22:03:22.967 +05:30 [INF] Hosting environment: Development
+2026-02-23 22:03:22.987 +05:30 [INF] Content root path: C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API
+2026-02-23 22:03:23.006 +05:30 [DBG] Hosting started
+2026-02-23 22:03:23.027 +05:30 [DBG] Connection id "0HNJIV51AQLK6" received FIN.
+2026-02-23 22:03:23.047 +05:30 [DBG] Connection id "0HNJIV51AQLK6" accepted.
+2026-02-23 22:03:23.069 +05:30 [DBG] Connection id "0HNJIV51AQLK6" started.
+2026-02-23 22:03:23.081 +05:30 [DBG] Connection id "0HNJIV51AQLK7" accepted.
+2026-02-23 22:03:23.120 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-02-23 22:03:23.123 +05:30 [DBG] Connection id "0HNJIV51AQLK7" started.
+2026-02-23 22:03:23.155 +05:30 [DBG] Connection id "0HNJIV51AQLK6" stopped.
+2026-02-23 22:03:23.182 +05:30 [DBG] Connection id "0HNJIV51AQLK6" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-02-23 22:03:23.488 +05:30 [DBG] Connection 0HNJIV51AQLK7 established using the following protocol: "Tls13"
+2026-02-23 22:03:23.808 +05:30 [INF] Request starting HTTP/1.1 GET https://localhost:7053/api/cities - null null
+2026-02-23 22:03:24.010 +05:30 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2026-02-23 22:03:24.344 +05:30 [DBG] 1 candidate(s) found for the request path '/api/cities'
+2026-02-23 22:03:24.393 +05:30 [DBG] Endpoint 'CityInfo.API.Controllers.CityController.GetCities (CityInfo.API)' with route pattern 'api/cities' is valid for the request path '/api/cities'
+2026-02-23 22:03:24.537 +05:30 [DBG] Request matched endpoint 'CityInfo.API.Controllers.CityController.GetCities (CityInfo.API)'
+2026-02-23 22:03:24.616 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-02-23 22:03:24.649 +05:30 [INF] Executing endpoint 'CityInfo.API.Controllers.CityController.GetCities (CityInfo.API)'
+2026-02-23 22:03:24.784 +05:30 [INF] Route matched with {action = "GetCities", controller = "City"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[CityInfo.API.Models.CityWithoutPoIDto]]] GetCities() on controller CityInfo.API.Controllers.CityController (CityInfo.API).
+2026-02-23 22:03:24.802 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-02-23 22:03:24.814 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-02-23 22:03:24.827 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-02-23 22:03:24.840 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-02-23 22:03:24.858 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-02-23 22:03:24.882 +05:30 [DBG] Executing controller factory for controller CityInfo.API.Controllers.CityController (CityInfo.API)
+2026-02-23 22:03:25.703 +05:30 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2026-02-23 22:03:25.825 +05:30 [DBG] Executed controller factory for controller CityInfo.API.Controllers.CityController (CityInfo.API)
+2026-02-23 22:03:26.577 +05:30 [DBG] Connection id "0HNJIV51AQLK8" accepted.
+2026-02-23 22:03:26.608 +05:30 [DBG] Connection id "0HNJIV51AQLK8" started.
+2026-02-23 22:03:26.796 +05:30 [DBG] Connection 0HNJIV51AQLK8 established using the following protocol: "Tls13"
+2026-02-23 22:03:27.005 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7053/swagger/index.html - null null
+2026-02-23 22:03:28.760 +05:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2026-02-23 22:03:28.865 +05:30 [DBG] Request did not match any endpoints
+2026-02-23 22:03:29.302 +05:30 [DBG] Response markup is scheduled to include Browser Link script injection.
+2026-02-23 22:03:29.315 +05:30 [DBG] Response markup is scheduled to include browser refresh script injection.
+2026-02-23 22:03:30.127 +05:30 [DBG] Response markup was updated to include Browser Link script injection.
+2026-02-23 22:03:30.151 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7053/_vs/browserLink - null null
+2026-02-23 22:03:30.162 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7053/_framework/aspnetcore-browser-refresh.js - null null
+2026-02-23 22:03:30.397 +05:30 [DBG] Response markup was updated to include browser refresh script injection.
+2026-02-23 22:03:30.639 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7053/swagger/index.html - 200 null text/html;charset=utf-8 3612.8976ms
+2026-02-23 22:03:30.643 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7053/_framework/aspnetcore-browser-refresh.js - 200 13760 application/javascript; charset=utf-8 479.7653ms
+2026-02-23 22:03:31.130 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7053/_vs/browserLink - 200 null text/javascript; charset=UTF-8 979.9439ms
+2026-02-23 22:03:31.843 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7053/swagger/v1/swagger.json - null null
+2026-02-23 22:03:31.936 +05:30 [DBG] No candidates found for the request path '/swagger/v1/swagger.json'
+2026-02-23 22:03:31.947 +05:30 [DBG] Request did not match any endpoints
+2026-02-23 22:03:32.041 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7053/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 197.7784ms
+2026-02-23 22:03:32.838 +05:30 [DBG] Entity Framework Core 8.0.0 initialized 'CityInfoContext' using provider 'Microsoft.EntityFrameworkCore.Sqlite:8.0.0' with options: None
+2026-02-23 22:03:33.031 +05:30 [DBG] Compiling query expression: 
+'DbSet<City>()
+    .OrderBy(c => c.Name)'
+2026-02-23 22:03:33.907 +05:30 [DBG] Generated query execution expression: 
+'queryContext => new SingleQueryingEnumerable<City>(
+    (RelationalQueryContext)queryContext, 
+    RelationalCommandCache.QueryExpression(
+        Projection Mapping:
+            EmptyProjectionMember -> Dictionary<IProperty, int> { [Property: City.Id (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 0], [Property: City.Description (string) MaxLength(200), 1], [Property: City.Name (string) Required MaxLength(50), 2] }
+        SELECT c.Id, c.Description, c.Name
+        FROM Cities AS c
+        ORDER BY c.Name ASC), 
+    null, 
+    Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, City>, 
+    CityInfo.API.DbContexts.CityInfoContext, 
+    False, 
+    False, 
+    True
+)'
+2026-02-23 22:03:34.027 +05:30 [DBG] Creating DbConnection.
+2026-02-23 22:03:34.076 +05:30 [DBG] Created DbConnection. (55ms).
+2026-02-23 22:03:34.096 +05:30 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2026-02-23 22:03:34.165 +05:30 [DBG] Opened connection to database 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db'.
+2026-02-23 22:03:34.187 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-02-23 22:03:34.215 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (17ms).
+2026-02-23 22:03:34.227 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (43ms).
+2026-02-23 22:03:34.258 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."Id", "c"."Description", "c"."Name"
+FROM "Cities" AS "c"
+ORDER BY "c"."Name"
+2026-02-23 22:03:34.430 +05:30 [INF] Executed DbCommand (176ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."Id", "c"."Description", "c"."Name"
+FROM "Cities" AS "c"
+ORDER BY "c"."Name"
+2026-02-23 22:03:34.528 +05:30 [DBG] Context 'CityInfoContext' started tracking 'City' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-23 22:03:34.610 +05:30 [DBG] Context 'CityInfoContext' started tracking 'City' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-23 22:03:34.623 +05:30 [DBG] Context 'CityInfoContext' started tracking 'City' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-23 22:03:34.647 +05:30 [DBG] Closing data reader to 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db'.
+2026-02-23 22:03:34.679 +05:30 [DBG] A data reader for 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db' is being disposed after spending 215ms reading results.
+2026-02-23 22:03:34.708 +05:30 [DBG] Closing connection to database 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db'.
+2026-02-23 22:03:34.728 +05:30 [DBG] Closed connection to database 'main' on server 'CityInfo.db' (18ms).
+2026-02-23 22:03:34.752 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.NewtonsoftJsonOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.XmlDataContractSerializerOutputFormatter"]
+2026-02-23 22:03:34.779 +05:30 [DBG] No information found on request to perform content negotiation.
+2026-02-23 22:03:34.786 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2026-02-23 22:03:34.796 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2026-02-23 22:03:34.809 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.NewtonsoftJsonOutputFormatter' and content type 'application/json' to write the response.
+2026-02-23 22:03:34.828 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[CityInfo.API.Models.CityWithoutPoIDto, CityInfo.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-23 22:03:35.361 +05:30 [INF] Executed action CityInfo.API.Controllers.CityController.GetCities (CityInfo.API) in 10475.5376ms
+2026-02-23 22:03:35.375 +05:30 [INF] Executed endpoint 'CityInfo.API.Controllers.CityController.GetCities (CityInfo.API)'
+2026-02-23 22:03:35.387 +05:30 [DBG] Connection id "0HNJIV51AQLK7" completed keep alive response.
+2026-02-23 22:03:35.404 +05:30 [DBG] 'CityInfoContext' disposed.
+2026-02-23 22:03:35.444 +05:30 [DBG] Disposing connection to database 'main' on server 'CityInfo.db'.
+2026-02-23 22:03:35.462 +05:30 [DBG] Disposed connection to database 'main' on server 'CityInfo.db' (18ms).
+2026-02-23 22:03:35.479 +05:30 [INF] Request finished HTTP/1.1 GET https://localhost:7053/api/cities - 200 199 application/json; charset=utf-8 11700.1836ms
+2026-02-23 22:07:56.256 +05:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2026-02-23 22:07:56.640 +05:30 [DBG] Hosting starting
+2026-02-23 22:07:57.332 +05:30 [INF] Now listening on: https://localhost:7053
+2026-02-23 22:07:57.340 +05:30 [INF] Now listening on: http://localhost:5171
+2026-02-23 22:07:57.345 +05:30 [DBG] Loaded hosting startup assembly CityInfo.API
+2026-02-23 22:07:57.351 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.ApiEndpointDiscovery
+2026-02-23 22:07:57.357 +05:30 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2026-02-23 22:07:57.362 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2026-02-23 22:07:57.496 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-23 22:07:57.503 +05:30 [INF] Hosting environment: Development
+2026-02-23 22:07:57.512 +05:30 [INF] Content root path: C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API
+2026-02-23 22:07:57.521 +05:30 [DBG] Hosting started
+2026-02-23 22:07:57.554 +05:30 [DBG] Connection id "0HNJIV7JAKRL1" received FIN.
+2026-02-23 22:07:57.579 +05:30 [DBG] Connection id "0HNJIV7JAKRL1" accepted.
+2026-02-23 22:07:57.592 +05:30 [DBG] Connection id "0HNJIV7JAKRL1" started.
+2026-02-23 22:07:57.631 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-02-23 22:07:57.686 +05:30 [DBG] Connection id "0HNJIV7JAKRL1" stopped.
+2026-02-23 22:07:57.706 +05:30 [DBG] Connection id "0HNJIV7JAKRL1" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-02-23 22:07:58.306 +05:30 [DBG] Connection id "0HNJIV7JAKRL2" accepted.
+2026-02-23 22:07:58.321 +05:30 [DBG] Connection id "0HNJIV7JAKRL2" started.
+2026-02-23 22:07:58.489 +05:30 [DBG] Connection 0HNJIV7JAKRL2 established using the following protocol: "Tls13"
+2026-02-23 22:07:58.846 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7053/swagger/index.html - null null
+2026-02-23 22:07:59.643 +05:30 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2026-02-23 22:07:59.837 +05:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2026-02-23 22:07:59.920 +05:30 [DBG] Request did not match any endpoints
+2026-02-23 22:08:00.398 +05:30 [DBG] Response markup is scheduled to include Browser Link script injection.
+2026-02-23 22:08:00.539 +05:30 [DBG] Response markup is scheduled to include browser refresh script injection.
+2026-02-23 22:08:00.675 +05:30 [DBG] Response markup was updated to include Browser Link script injection.
+2026-02-23 22:08:00.683 +05:30 [DBG] Response markup was updated to include browser refresh script injection.
+2026-02-23 22:08:00.697 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7053/swagger/index.html - 200 null text/html;charset=utf-8 1858.9665ms
+2026-02-23 22:08:00.955 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7053/_framework/aspnetcore-browser-refresh.js - null null
+2026-02-23 22:08:00.962 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7053/_vs/browserLink - null null
+2026-02-23 22:08:01.063 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7053/_framework/aspnetcore-browser-refresh.js - 200 13760 application/javascript; charset=utf-8 108.3233ms
+2026-02-23 22:08:01.284 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7053/_vs/browserLink - 200 null text/javascript; charset=UTF-8 321.6296ms
+2026-02-23 22:08:01.787 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7053/swagger/v1/swagger.json - null null
+2026-02-23 22:08:01.991 +05:30 [DBG] No candidates found for the request path '/swagger/v1/swagger.json'
+2026-02-23 22:08:02.087 +05:30 [DBG] Request did not match any endpoints
+2026-02-23 22:08:02.460 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7053/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 673.0765ms
+2026-02-23 22:08:22.230 +05:30 [DBG] Connection id "0HNJIV7JAKRL3" accepted.
+2026-02-23 22:08:22.231 +05:30 [DBG] Connection id "0HNJIV7JAKRL3" received FIN.
+2026-02-23 22:08:22.241 +05:30 [DBG] Connection id "0HNJIV7JAKRL3" started.
+2026-02-23 22:08:22.242 +05:30 [DBG] Connection id "0HNJIV7JAKRL4" accepted.
+2026-02-23 22:08:22.253 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-02-23 22:08:22.256 +05:30 [DBG] Connection id "0HNJIV7JAKRL4" started.
+2026-02-23 22:08:22.263 +05:30 [DBG] Connection id "0HNJIV7JAKRL3" stopped.
+2026-02-23 22:08:22.273 +05:30 [DBG] Connection id "0HNJIV7JAKRL3" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-02-23 22:08:22.282 +05:30 [DBG] Connection 0HNJIV7JAKRL4 established using the following protocol: "Tls13"
+2026-02-23 22:08:22.295 +05:30 [INF] Request starting HTTP/1.1 GET https://localhost:7053/api/cities - null null
+2026-02-23 22:08:22.321 +05:30 [DBG] 1 candidate(s) found for the request path '/api/cities'
+2026-02-23 22:08:22.339 +05:30 [DBG] Endpoint 'CityInfo.API.Controllers.CityController.GetCities (CityInfo.API)' with route pattern 'api/cities' is valid for the request path '/api/cities'
+2026-02-23 22:08:22.349 +05:30 [DBG] Request matched endpoint 'CityInfo.API.Controllers.CityController.GetCities (CityInfo.API)'
+2026-02-23 22:08:22.363 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-02-23 22:08:22.373 +05:30 [INF] Executing endpoint 'CityInfo.API.Controllers.CityController.GetCities (CityInfo.API)'
+2026-02-23 22:08:22.406 +05:30 [INF] Route matched with {action = "GetCities", controller = "City"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[CityInfo.API.Models.CityWithoutPoIDto]]] GetCities() on controller CityInfo.API.Controllers.CityController (CityInfo.API).
+2026-02-23 22:08:22.415 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-02-23 22:08:22.424 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-02-23 22:08:22.433 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-02-23 22:08:22.440 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-02-23 22:08:22.443 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-02-23 22:08:22.453 +05:30 [DBG] Executing controller factory for controller CityInfo.API.Controllers.CityController (CityInfo.API)
+2026-02-23 22:08:22.637 +05:30 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2026-02-23 22:08:22.743 +05:30 [DBG] Executed controller factory for controller CityInfo.API.Controllers.CityController (CityInfo.API)
+2026-02-23 22:08:25.674 +05:30 [DBG] Entity Framework Core 8.0.0 initialized 'CityInfoContext' using provider 'Microsoft.EntityFrameworkCore.Sqlite:8.0.0' with options: None
+2026-02-23 22:08:25.766 +05:30 [DBG] Compiling query expression: 
+'DbSet<City>()
+    .OrderBy(c => c.Name)'
+2026-02-23 22:08:26.267 +05:30 [DBG] Generated query execution expression: 
+'queryContext => new SingleQueryingEnumerable<City>(
+    (RelationalQueryContext)queryContext, 
+    RelationalCommandCache.QueryExpression(
+        Projection Mapping:
+            EmptyProjectionMember -> Dictionary<IProperty, int> { [Property: City.Id (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 0], [Property: City.Description (string) MaxLength(200), 1], [Property: City.Name (string) Required MaxLength(50), 2] }
+        SELECT c.Id, c.Description, c.Name
+        FROM Cities AS c
+        ORDER BY c.Name ASC), 
+    null, 
+    Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, City>, 
+    CityInfo.API.DbContexts.CityInfoContext, 
+    False, 
+    False, 
+    True
+)'
+2026-02-23 22:08:26.328 +05:30 [DBG] Creating DbConnection.
+2026-02-23 22:08:26.365 +05:30 [DBG] Created DbConnection. (25ms).
+2026-02-23 22:08:26.377 +05:30 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2026-02-23 22:08:26.444 +05:30 [DBG] Opened connection to database 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db'.
+2026-02-23 22:08:26.458 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-02-23 22:08:26.486 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (15ms).
+2026-02-23 22:08:26.496 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (35ms).
+2026-02-23 22:08:26.519 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."Id", "c"."Description", "c"."Name"
+FROM "Cities" AS "c"
+ORDER BY "c"."Name"
+2026-02-23 22:08:26.690 +05:30 [INF] Executed DbCommand (168ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."Id", "c"."Description", "c"."Name"
+FROM "Cities" AS "c"
+ORDER BY "c"."Name"
+2026-02-23 22:08:26.801 +05:30 [DBG] Context 'CityInfoContext' started tracking 'City' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-23 22:08:26.875 +05:30 [DBG] Context 'CityInfoContext' started tracking 'City' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-23 22:08:26.886 +05:30 [DBG] Context 'CityInfoContext' started tracking 'City' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-23 22:08:26.916 +05:30 [DBG] Closing data reader to 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db'.
+2026-02-23 22:08:26.950 +05:30 [DBG] A data reader for 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db' is being disposed after spending 218ms reading results.
+2026-02-23 22:08:26.973 +05:30 [DBG] Closing connection to database 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db'.
+2026-02-23 22:08:26.999 +05:30 [DBG] Closed connection to database 'main' on server 'CityInfo.db' (24ms).
+2026-02-23 22:08:27.015 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.NewtonsoftJsonOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.XmlDataContractSerializerOutputFormatter"]
+2026-02-23 22:08:27.038 +05:30 [DBG] No information found on request to perform content negotiation.
+2026-02-23 22:08:27.044 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2026-02-23 22:08:27.050 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2026-02-23 22:08:27.059 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.NewtonsoftJsonOutputFormatter' and content type 'application/json' to write the response.
+2026-02-23 22:08:27.068 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[CityInfo.API.Models.CityWithoutPoIDto, CityInfo.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-23 22:08:27.367 +05:30 [INF] Executed action CityInfo.API.Controllers.CityController.GetCities (CityInfo.API) in 4905.8399ms
+2026-02-23 22:08:27.373 +05:30 [INF] Executed endpoint 'CityInfo.API.Controllers.CityController.GetCities (CityInfo.API)'
+2026-02-23 22:08:27.381 +05:30 [DBG] Connection id "0HNJIV7JAKRL4" completed keep alive response.
+2026-02-23 22:08:27.397 +05:30 [DBG] 'CityInfoContext' disposed.
+2026-02-23 22:08:27.420 +05:30 [DBG] Disposing connection to database 'main' on server 'CityInfo.db'.
+2026-02-23 22:08:27.429 +05:30 [DBG] Disposed connection to database 'main' on server 'CityInfo.db' (11ms).
+2026-02-23 22:08:27.436 +05:30 [INF] Request finished HTTP/1.1 GET https://localhost:7053/api/cities - 200 199 application/json; charset=utf-8 5141.3172ms
+2026-02-23 22:09:56.104 +05:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2026-02-23 22:09:57.602 +05:30 [DBG] Hosting starting
+2026-02-23 22:10:00.067 +05:30 [INF] Now listening on: https://localhost:7053
+2026-02-23 22:10:00.114 +05:30 [INF] Now listening on: http://localhost:5171
+2026-02-23 22:10:00.175 +05:30 [DBG] Loaded hosting startup assembly CityInfo.API
+2026-02-23 22:10:00.179 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.ApiEndpointDiscovery
+2026-02-23 22:10:00.196 +05:30 [DBG] Connection id "0HNJIV8NS7J4B" received FIN.
+2026-02-23 22:10:00.227 +05:30 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2026-02-23 22:10:00.245 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2026-02-23 22:10:00.271 +05:30 [DBG] Connection id "0HNJIV8NS7J4B" accepted.
+2026-02-23 22:10:00.301 +05:30 [DBG] Connection id "0HNJIV8NS7J4B" started.
+2026-02-23 22:10:00.641 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-02-23 22:10:01.355 +05:30 [DBG] Connection id "0HNJIV8NS7J4B" stopped.
+2026-02-23 22:10:01.494 +05:30 [DBG] Connection id "0HNJIV8NS7J4B" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-02-23 22:10:02.322 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-23 22:10:02.557 +05:30 [DBG] Connection id "0HNJIV8NS7J4C" accepted.
+2026-02-23 22:10:03.073 +05:30 [DBG] Connection id "0HNJIV8NS7J4C" started.
+2026-02-23 22:10:03.088 +05:30 [INF] Hosting environment: Development
+2026-02-23 22:10:03.117 +05:30 [INF] Content root path: C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API
+2026-02-23 22:10:03.159 +05:30 [DBG] Hosting started
+2026-02-23 22:10:04.011 +05:30 [DBG] Connection 0HNJIV8NS7J4C established using the following protocol: "Tls13"
+2026-02-23 22:10:04.889 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7053/swagger/index.html - null null
+2026-02-23 22:10:06.573 +05:30 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2026-02-23 22:10:06.793 +05:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2026-02-23 22:10:06.817 +05:30 [DBG] Request did not match any endpoints
+2026-02-23 22:10:07.426 +05:30 [DBG] Response markup is scheduled to include Browser Link script injection.
+2026-02-23 22:10:07.441 +05:30 [DBG] Response markup is scheduled to include browser refresh script injection.
+2026-02-23 22:10:08.045 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7053/_vs/browserLink - null null
+2026-02-23 22:10:08.045 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7053/_framework/aspnetcore-browser-refresh.js - null null
+2026-02-23 22:10:08.070 +05:30 [DBG] Response markup was updated to include Browser Link script injection.
+2026-02-23 22:10:08.214 +05:30 [DBG] Response markup was updated to include browser refresh script injection.
+2026-02-23 22:10:08.245 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7053/swagger/index.html - 200 null text/html;charset=utf-8 3398.4203ms
+2026-02-23 22:10:08.383 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7053/_framework/aspnetcore-browser-refresh.js - 200 13760 application/javascript; charset=utf-8 337.2866ms
+2026-02-23 22:10:08.606 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7053/_vs/browserLink - 200 null text/javascript; charset=UTF-8 562.6081ms
+2026-02-23 22:10:10.554 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7053/swagger/v1/swagger.json - null null
+2026-02-23 22:10:11.062 +05:30 [DBG] No candidates found for the request path '/swagger/v1/swagger.json'
+2026-02-23 22:10:11.068 +05:30 [DBG] Request did not match any endpoints
+2026-02-23 22:10:11.724 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7053/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 1169.5115ms
+2026-02-23 22:10:21.578 +05:30 [DBG] Connection id "0HNJIV8NS7J4C" received FIN.
+2026-02-23 22:10:21.622 +05:30 [DBG] The connection queue processing loop for 0HNJIV8NS7J4C completed.
+2026-02-23 22:10:21.643 +05:30 [DBG] Connection id "0HNJIV8NS7J4C" is closed. The last processed stream ID was 7.
+2026-02-23 22:10:21.721 +05:30 [DBG] Connection id "0HNJIV8NS7J4C" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-02-23 22:10:21.754 +05:30 [DBG] Connection id "0HNJIV8NS7J4C" stopped.
+2026-02-23 22:10:42.213 +05:30 [DBG] Connection id "0HNJIV8NS7J4D" accepted.
+2026-02-23 22:10:42.223 +05:30 [DBG] Connection id "0HNJIV8NS7J4D" received FIN.
+2026-02-23 22:10:42.305 +05:30 [DBG] Connection id "0HNJIV8NS7J4D" started.
+2026-02-23 22:10:42.344 +05:30 [DBG] Connection id "0HNJIV8NS7J4E" accepted.
+2026-02-23 22:10:42.369 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-02-23 22:10:42.394 +05:30 [DBG] Connection id "0HNJIV8NS7J4E" started.
+2026-02-23 22:10:42.426 +05:30 [DBG] Connection id "0HNJIV8NS7J4D" stopped.
+2026-02-23 22:10:42.443 +05:30 [DBG] Connection id "0HNJIV8NS7J4D" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-02-23 22:10:42.463 +05:30 [DBG] Connection 0HNJIV8NS7J4E established using the following protocol: "Tls13"
+2026-02-23 22:10:42.506 +05:30 [INF] Request starting HTTP/1.1 GET https://localhost:7053/api/cities - null null
+2026-02-23 22:10:42.567 +05:30 [DBG] 1 candidate(s) found for the request path '/api/cities'
+2026-02-23 22:10:42.605 +05:30 [DBG] Endpoint 'CityInfo.API.Controllers.CityController.GetCities (CityInfo.API)' with route pattern 'api/cities' is valid for the request path '/api/cities'
+2026-02-23 22:10:42.620 +05:30 [DBG] Request matched endpoint 'CityInfo.API.Controllers.CityController.GetCities (CityInfo.API)'
+2026-02-23 22:10:42.651 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-02-23 22:10:42.668 +05:30 [INF] Executing endpoint 'CityInfo.API.Controllers.CityController.GetCities (CityInfo.API)'
+2026-02-23 22:10:42.764 +05:30 [INF] Route matched with {action = "GetCities", controller = "City"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[CityInfo.API.Models.CityWithoutPoIDto]]] GetCities() on controller CityInfo.API.Controllers.CityController (CityInfo.API).
+2026-02-23 22:10:42.802 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-02-23 22:10:42.810 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-02-23 22:10:42.826 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-02-23 22:10:42.842 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-02-23 22:10:42.857 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-02-23 22:10:42.879 +05:30 [DBG] Executing controller factory for controller CityInfo.API.Controllers.CityController (CityInfo.API)
+2026-02-23 22:12:22.815 +05:30 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2026-02-23 22:12:36.236 +05:30 [DBG] Entity Framework Core 8.0.0 initialized 'CityInfoContext' using provider 'Microsoft.EntityFrameworkCore.Sqlite:8.0.0' with options: None
+2026-02-23 22:12:51.166 +05:30 [DBG] DetectChanges starting for 'CityInfoContext'.
+2026-02-23 22:12:51.181 +05:30 [DBG] DetectChanges completed for 'CityInfoContext'.
+2026-02-23 22:13:16.727 +05:30 [DBG] DetectChanges starting for 'CityInfoContext'.
+2026-02-23 22:13:16.732 +05:30 [DBG] DetectChanges completed for 'CityInfoContext'.
+2026-02-23 22:13:25.127 +05:30 [DBG] DetectChanges starting for 'CityInfoContext'.
+2026-02-23 22:13:25.135 +05:30 [DBG] DetectChanges completed for 'CityInfoContext'.
+2026-02-23 22:14:09.816 +05:30 [DBG] Executed controller factory for controller CityInfo.API.Controllers.CityController (CityInfo.API)
+2026-02-23 22:14:10.110 +05:30 [DBG] Compiling query expression: 
+'DbSet<City>()
+    .OrderBy(c => c.Name)'
+2026-02-23 22:14:11.113 +05:30 [DBG] Generated query execution expression: 
+'queryContext => new SingleQueryingEnumerable<City>(
+    (RelationalQueryContext)queryContext, 
+    RelationalCommandCache.QueryExpression(
+        Projection Mapping:
+            EmptyProjectionMember -> Dictionary<IProperty, int> { [Property: City.Id (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 0], [Property: City.Description (string) MaxLength(200), 1], [Property: City.Name (string) Required MaxLength(50), 2] }
+        SELECT c.Id, c.Description, c.Name
+        FROM Cities AS c
+        ORDER BY c.Name ASC), 
+    null, 
+    Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, City>, 
+    CityInfo.API.DbContexts.CityInfoContext, 
+    False, 
+    False, 
+    True
+)'
+2026-02-23 22:14:11.214 +05:30 [DBG] Creating DbConnection.
+2026-02-23 22:14:11.254 +05:30 [DBG] Created DbConnection. (39ms).
+2026-02-23 22:14:11.268 +05:30 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2026-02-23 22:14:11.316 +05:30 [DBG] Opened connection to database 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db'.
+2026-02-23 22:14:11.333 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-02-23 22:14:11.352 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (18ms).
+2026-02-23 22:14:11.371 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (38ms).
+2026-02-23 22:14:11.408 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."Id", "c"."Description", "c"."Name"
+FROM "Cities" AS "c"
+ORDER BY "c"."Name"
+2026-02-23 22:14:11.556 +05:30 [INF] Executed DbCommand (159ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."Id", "c"."Description", "c"."Name"
+FROM "Cities" AS "c"
+ORDER BY "c"."Name"
+2026-02-23 22:14:11.652 +05:30 [DBG] Context 'CityInfoContext' started tracking 'City' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-23 22:14:11.707 +05:30 [DBG] Context 'CityInfoContext' started tracking 'City' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-23 22:14:11.716 +05:30 [DBG] Context 'CityInfoContext' started tracking 'City' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-23 22:14:11.731 +05:30 [DBG] Closing data reader to 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db'.
+2026-02-23 22:14:11.747 +05:30 [DBG] A data reader for 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db' is being disposed after spending 167ms reading results.
+2026-02-23 22:14:11.760 +05:30 [DBG] Closing connection to database 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db'.
+2026-02-23 22:14:11.775 +05:30 [DBG] Closed connection to database 'main' on server 'CityInfo.db' (15ms).
+2026-02-23 22:14:11.811 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.NewtonsoftJsonOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.XmlDataContractSerializerOutputFormatter"]
+2026-02-23 22:14:11.839 +05:30 [DBG] No information found on request to perform content negotiation.
+2026-02-23 22:14:11.847 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2026-02-23 22:14:11.853 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2026-02-23 22:14:11.861 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.NewtonsoftJsonOutputFormatter' and content type 'application/json' to write the response.
+2026-02-23 22:14:11.871 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[CityInfo.API.Models.CityWithoutPoIDto, CityInfo.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-23 22:14:22.066 +05:30 [INF] Executed action CityInfo.API.Controllers.CityController.GetCities (CityInfo.API) in 219175.581ms
+2026-02-23 22:14:22.089 +05:30 [INF] Executed endpoint 'CityInfo.API.Controllers.CityController.GetCities (CityInfo.API)'
+2026-02-23 22:14:22.094 +05:30 [DBG] Connection id "0HNJIV8NS7J4E" completed keep alive response.
+2026-02-23 22:14:22.107 +05:30 [DBG] 'CityInfoContext' disposed.
+2026-02-23 22:14:22.130 +05:30 [DBG] Disposing connection to database 'main' on server 'CityInfo.db'.
+2026-02-23 22:14:22.147 +05:30 [DBG] Disposed connection to database 'main' on server 'CityInfo.db' (14ms).
+2026-02-23 22:14:22.163 +05:30 [INF] Request finished HTTP/1.1 GET https://localhost:7053/api/cities - 200 199 application/json; charset=utf-8 219657.8092ms
+2026-02-23 22:51:08.484 +05:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2026-02-23 22:51:08.596 +05:30 [DBG] Hosting starting
+2026-02-23 22:51:08.743 +05:30 [INF] Now listening on: https://localhost:7053
+2026-02-23 22:51:08.747 +05:30 [INF] Now listening on: http://localhost:5171
+2026-02-23 22:51:08.750 +05:30 [DBG] Loaded hosting startup assembly CityInfo.API
+2026-02-23 22:51:08.754 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.ApiEndpointDiscovery
+2026-02-23 22:51:08.756 +05:30 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2026-02-23 22:51:08.758 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2026-02-23 22:51:08.814 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-23 22:51:08.817 +05:30 [INF] Hosting environment: Development
+2026-02-23 22:51:08.822 +05:30 [INF] Content root path: C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API
+2026-02-23 22:51:08.825 +05:30 [DBG] Hosting started
+2026-02-23 22:51:09.040 +05:30 [DBG] Connection id "0HNJIVVNKVP2Q" accepted.
+2026-02-23 22:51:09.040 +05:30 [DBG] Connection id "0HNJIVVNKVP2P" accepted.
+2026-02-23 22:51:09.045 +05:30 [DBG] Connection id "0HNJIVVNKVP2Q" received FIN.
+2026-02-23 22:51:09.045 +05:30 [DBG] Connection id "0HNJIVVNKVP2Q" started.
+2026-02-23 22:51:09.046 +05:30 [DBG] Connection id "0HNJIVVNKVP2P" received FIN.
+2026-02-23 22:51:09.047 +05:30 [DBG] Connection id "0HNJIVVNKVP2P" started.
+2026-02-23 22:51:09.061 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-02-23 22:51:09.061 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-02-23 22:51:09.085 +05:30 [DBG] Connection id "0HNJIVVNKVP2P" stopped.
+2026-02-23 22:51:09.086 +05:30 [DBG] Connection id "0HNJIVVNKVP2Q" stopped.
+2026-02-23 22:51:09.092 +05:30 [DBG] Connection id "0HNJIVVNKVP2P" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-02-23 22:51:09.092 +05:30 [DBG] Connection id "0HNJIVVNKVP2Q" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-02-23 22:51:09.553 +05:30 [DBG] Connection id "0HNJIVVNKVP2R" accepted.
+2026-02-23 22:51:09.559 +05:30 [DBG] Connection id "0HNJIVVNKVP2R" started.
+2026-02-23 22:51:09.625 +05:30 [DBG] Connection 0HNJIVVNKVP2R established using the following protocol: "Tls13"
+2026-02-23 22:51:09.686 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7053/swagger/index.html - null null
+2026-02-23 22:51:09.883 +05:30 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2026-02-23 22:51:09.909 +05:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2026-02-23 22:51:09.915 +05:30 [DBG] Request did not match any endpoints
+2026-02-23 22:51:10.037 +05:30 [DBG] Response markup is scheduled to include Browser Link script injection.
+2026-02-23 22:51:10.043 +05:30 [DBG] Response markup is scheduled to include browser refresh script injection.
+2026-02-23 22:51:10.075 +05:30 [DBG] Response markup was updated to include Browser Link script injection.
+2026-02-23 22:51:10.085 +05:30 [DBG] Response markup was updated to include browser refresh script injection.
+2026-02-23 22:51:10.091 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7053/swagger/index.html - 200 null text/html;charset=utf-8 407.235ms
+2026-02-23 22:51:10.136 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7053/_framework/aspnetcore-browser-refresh.js - null null
+2026-02-23 22:51:10.155 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7053/_framework/aspnetcore-browser-refresh.js - 200 13760 application/javascript; charset=utf-8 18.5554ms
+2026-02-23 22:51:10.182 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7053/_vs/browserLink - null null
+2026-02-23 22:51:10.278 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7053/_vs/browserLink - 200 null text/javascript; charset=UTF-8 95.4402ms
+2026-02-23 22:51:10.395 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7053/swagger/v1/swagger.json - null null
+2026-02-23 22:51:10.407 +05:30 [DBG] No candidates found for the request path '/swagger/v1/swagger.json'
+2026-02-23 22:51:10.410 +05:30 [DBG] Request did not match any endpoints
+2026-02-23 22:51:10.443 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7053/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 48.0196ms
+2026-02-23 22:51:13.858 +05:30 [DBG] Connection id "0HNJIVVNKVP2S" accepted.
+2026-02-23 22:51:13.858 +05:30 [DBG] Connection id "0HNJIVVNKVP2S" received FIN.
+2026-02-23 22:51:13.861 +05:30 [DBG] Connection id "0HNJIVVNKVP2S" started.
+2026-02-23 22:51:13.861 +05:30 [DBG] Connection id "0HNJIVVNKVP2T" accepted.
+2026-02-23 22:51:13.865 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-02-23 22:51:13.867 +05:30 [DBG] Connection id "0HNJIVVNKVP2T" started.
+2026-02-23 22:51:13.871 +05:30 [DBG] Connection id "0HNJIVVNKVP2S" stopped.
+2026-02-23 22:51:13.877 +05:30 [DBG] Connection id "0HNJIVVNKVP2S" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-02-23 22:51:13.881 +05:30 [DBG] Connection 0HNJIVVNKVP2T established using the following protocol: "Tls13"
+2026-02-23 22:51:13.887 +05:30 [INF] Request starting HTTP/1.1 GET https://localhost:7053/api/cities - null null
+2026-02-23 22:51:13.899 +05:30 [DBG] 1 candidate(s) found for the request path '/api/cities'
+2026-02-23 22:51:13.908 +05:30 [DBG] Endpoint 'CityInfo.API.Controllers.CityController.GetCities (CityInfo.API)' with route pattern 'api/cities' is valid for the request path '/api/cities'
+2026-02-23 22:51:13.911 +05:30 [DBG] Request matched endpoint 'CityInfo.API.Controllers.CityController.GetCities (CityInfo.API)'
+2026-02-23 22:51:13.919 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-02-23 22:51:13.971 +05:30 [INF] Executing endpoint 'CityInfo.API.Controllers.CityController.GetCities (CityInfo.API)'
+2026-02-23 22:51:14.009 +05:30 [INF] Route matched with {action = "GetCities", controller = "City"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[CityInfo.API.Models.CityWithoutPoIDto]]] GetCities() on controller CityInfo.API.Controllers.CityController (CityInfo.API).
+2026-02-23 22:51:14.017 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-02-23 22:51:14.021 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-02-23 22:51:14.025 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-02-23 22:51:14.031 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-02-23 22:51:14.035 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-02-23 22:51:14.040 +05:30 [DBG] Executing controller factory for controller CityInfo.API.Controllers.CityController (CityInfo.API)
+2026-02-23 22:51:14.158 +05:30 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2026-02-23 22:51:14.303 +05:30 [DBG] Executed controller factory for controller CityInfo.API.Controllers.CityController (CityInfo.API)
+2026-02-23 22:51:15.330 +05:30 [DBG] Entity Framework Core 8.0.0 initialized 'CityInfoContext' using provider 'Microsoft.EntityFrameworkCore.Sqlite:8.0.0' with options: None
+2026-02-23 22:51:15.359 +05:30 [DBG] Compiling query expression: 
+'DbSet<City>()
+    .OrderBy(c => c.Name)'
+2026-02-23 22:51:15.543 +05:30 [DBG] Generated query execution expression: 
+'queryContext => new SingleQueryingEnumerable<City>(
+    (RelationalQueryContext)queryContext, 
+    RelationalCommandCache.QueryExpression(
+        Projection Mapping:
+            EmptyProjectionMember -> Dictionary<IProperty, int> { [Property: City.Id (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 0], [Property: City.Description (string) MaxLength(200), 1], [Property: City.Name (string) Required MaxLength(50), 2] }
+        SELECT c.Id, c.Description, c.Name
+        FROM Cities AS c
+        ORDER BY c.Name ASC), 
+    null, 
+    Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, City>, 
+    CityInfo.API.DbContexts.CityInfoContext, 
+    False, 
+    False, 
+    True
+)'
+2026-02-23 22:51:15.576 +05:30 [DBG] Creating DbConnection.
+2026-02-23 22:51:15.589 +05:30 [DBG] Created DbConnection. (10ms).
+2026-02-23 22:51:15.595 +05:30 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2026-02-23 22:51:15.614 +05:30 [DBG] Opened connection to database 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db'.
+2026-02-23 22:51:15.620 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-02-23 22:51:15.630 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (7ms).
+2026-02-23 22:51:15.634 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (14ms).
+2026-02-23 22:51:15.643 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."Id", "c"."Description", "c"."Name"
+FROM "Cities" AS "c"
+ORDER BY "c"."Name"
+2026-02-23 22:51:15.713 +05:30 [INF] Executed DbCommand (70ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."Id", "c"."Description", "c"."Name"
+FROM "Cities" AS "c"
+ORDER BY "c"."Name"
+2026-02-23 22:51:15.742 +05:30 [DBG] Context 'CityInfoContext' started tracking 'City' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-23 22:51:15.764 +05:30 [DBG] Context 'CityInfoContext' started tracking 'City' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-23 22:51:15.767 +05:30 [DBG] Context 'CityInfoContext' started tracking 'City' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-23 22:51:15.774 +05:30 [DBG] Closing data reader to 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db'.
+2026-02-23 22:51:15.785 +05:30 [DBG] A data reader for 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db' is being disposed after spending 59ms reading results.
+2026-02-23 22:51:15.791 +05:30 [DBG] Closing connection to database 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db'.
+2026-02-23 22:51:15.798 +05:30 [DBG] Closed connection to database 'main' on server 'CityInfo.db' (8ms).
+2026-02-23 22:51:15.820 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.NewtonsoftJsonOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.XmlDataContractSerializerOutputFormatter"]
+2026-02-23 22:51:15.826 +05:30 [DBG] No information found on request to perform content negotiation.
+2026-02-23 22:51:15.829 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2026-02-23 22:51:15.831 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2026-02-23 22:51:15.833 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.NewtonsoftJsonOutputFormatter' and content type 'application/json' to write the response.
+2026-02-23 22:51:15.836 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[CityInfo.API.Models.CityWithoutPoIDto, CityInfo.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-23 22:51:15.914 +05:30 [INF] Executed action CityInfo.API.Controllers.CityController.GetCities (CityInfo.API) in 1874.16ms
+2026-02-23 22:51:15.919 +05:30 [INF] Executed endpoint 'CityInfo.API.Controllers.CityController.GetCities (CityInfo.API)'
+2026-02-23 22:51:15.922 +05:30 [DBG] Connection id "0HNJIVVNKVP2T" completed keep alive response.
+2026-02-23 22:51:15.927 +05:30 [DBG] 'CityInfoContext' disposed.
+2026-02-23 22:51:15.935 +05:30 [DBG] Disposing connection to database 'main' on server 'CityInfo.db'.
+2026-02-23 22:51:15.939 +05:30 [DBG] Disposed connection to database 'main' on server 'CityInfo.db' (4ms).
+2026-02-23 22:51:15.942 +05:30 [INF] Request finished HTTP/1.1 GET https://localhost:7053/api/cities - 200 199 application/json; charset=utf-8 2055.5628ms
+2026-02-23 22:51:32.544 +05:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2026-02-23 22:51:32.789 +05:30 [DBG] Hosting starting
+2026-02-23 22:51:33.224 +05:30 [INF] Now listening on: https://localhost:7053
+2026-02-23 22:51:33.227 +05:30 [INF] Now listening on: http://localhost:5171
+2026-02-23 22:51:33.229 +05:30 [DBG] Loaded hosting startup assembly CityInfo.API
+2026-02-23 22:51:33.231 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.ApiEndpointDiscovery
+2026-02-23 22:51:33.234 +05:30 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2026-02-23 22:51:33.236 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2026-02-23 22:51:33.331 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-23 22:51:33.334 +05:30 [INF] Hosting environment: Development
+2026-02-23 22:51:33.336 +05:30 [INF] Content root path: C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API
+2026-02-23 22:51:33.339 +05:30 [DBG] Hosting started
+2026-02-23 22:51:33.530 +05:30 [DBG] Connection id "0HNJIVVUUHC5C" received FIN.
+2026-02-23 22:51:33.541 +05:30 [DBG] Connection id "0HNJIVVUUHC5C" accepted.
+2026-02-23 22:51:33.546 +05:30 [DBG] Connection id "0HNJIVVUUHC5C" started.
+2026-02-23 22:51:33.574 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-02-23 22:51:33.623 +05:30 [DBG] Connection id "0HNJIVVUUHC5C" stopped.
+2026-02-23 22:51:33.631 +05:30 [DBG] Connection id "0HNJIVVUUHC5C" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-02-23 22:51:35.955 +05:30 [DBG] Connection id "0HNJIVVUUHC5D" accepted.
+2026-02-23 22:51:35.959 +05:30 [DBG] Connection id "0HNJIVVUUHC5D" started.
+2026-02-23 22:51:36.055 +05:30 [DBG] Connection 0HNJIVVUUHC5D established using the following protocol: "Tls13"
+2026-02-23 22:51:36.183 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7053/swagger/index.html - null null
+2026-02-23 22:51:36.512 +05:30 [DBG] Connection id "0HNJIVVUUHC5E" accepted.
+2026-02-23 22:51:36.513 +05:30 [DBG] Connection id "0HNJIVVUUHC5E" received FIN.
+2026-02-23 22:51:36.516 +05:30 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2026-02-23 22:51:36.518 +05:30 [DBG] Connection id "0HNJIVVUUHC5F" accepted.
+2026-02-23 22:51:36.516 +05:30 [DBG] Connection id "0HNJIVVUUHC5E" started.
+2026-02-23 22:51:36.551 +05:30 [DBG] Connection id "0HNJIVVUUHC5F" started.
+2026-02-23 22:51:36.556 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-02-23 22:51:36.569 +05:30 [DBG] Connection 0HNJIVVUUHC5F established using the following protocol: "Tls13"
+2026-02-23 22:51:36.572 +05:30 [DBG] Connection id "0HNJIVVUUHC5E" stopped.
+2026-02-23 22:51:36.582 +05:30 [DBG] Connection id "0HNJIVVUUHC5E" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-02-23 22:51:36.586 +05:30 [INF] Request starting HTTP/1.1 GET https://localhost:7053/api/cities - null null
+2026-02-23 22:51:36.588 +05:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2026-02-23 22:51:36.620 +05:30 [DBG] Request did not match any endpoints
+2026-02-23 22:51:36.626 +05:30 [DBG] 1 candidate(s) found for the request path '/api/cities'
+2026-02-23 22:51:36.639 +05:30 [DBG] Endpoint 'CityInfo.API.Controllers.CityController.GetCities (CityInfo.API)' with route pattern 'api/cities' is valid for the request path '/api/cities'
+2026-02-23 22:51:36.662 +05:30 [DBG] Request matched endpoint 'CityInfo.API.Controllers.CityController.GetCities (CityInfo.API)'
+2026-02-23 22:51:36.671 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-02-23 22:51:36.679 +05:30 [INF] Executing endpoint 'CityInfo.API.Controllers.CityController.GetCities (CityInfo.API)'
+2026-02-23 22:51:36.748 +05:30 [INF] Route matched with {action = "GetCities", controller = "City"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[CityInfo.API.Models.CityWithoutPoIDto]]] GetCities() on controller CityInfo.API.Controllers.CityController (CityInfo.API).
+2026-02-23 22:51:36.757 +05:30 [DBG] Response markup is scheduled to include Browser Link script injection.
+2026-02-23 22:51:36.785 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-02-23 22:51:36.791 +05:30 [DBG] Response markup is scheduled to include browser refresh script injection.
+2026-02-23 22:51:36.791 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-02-23 22:51:36.832 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-02-23 22:51:36.874 +05:30 [DBG] Response markup was updated to include Browser Link script injection.
+2026-02-23 22:51:36.905 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-02-23 22:51:36.917 +05:30 [DBG] Response markup was updated to include browser refresh script injection.
+2026-02-23 22:51:36.928 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-02-23 22:51:36.942 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7053/swagger/index.html - 200 null text/html;charset=utf-8 776.5581ms
+2026-02-23 22:51:36.967 +05:30 [DBG] Executing controller factory for controller CityInfo.API.Controllers.CityController (CityInfo.API)
+2026-02-23 22:51:37.188 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7053/_framework/aspnetcore-browser-refresh.js - null null
+2026-02-23 22:51:37.188 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7053/_vs/browserLink - null null
+2026-02-23 22:51:41.413 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7053/_framework/aspnetcore-browser-refresh.js - 200 13760 application/javascript; charset=utf-8 4225.6096ms
+2026-02-23 22:51:41.468 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7053/_vs/browserLink - 200 null text/javascript; charset=UTF-8 4279.3931ms
+2026-02-23 22:51:41.502 +05:30 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2026-02-23 22:51:41.628 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7053/swagger/v1/swagger.json - null null
+2026-02-23 22:51:41.634 +05:30 [DBG] No candidates found for the request path '/swagger/v1/swagger.json'
+2026-02-23 22:51:41.636 +05:30 [DBG] Request did not match any endpoints
+2026-02-23 22:51:41.667 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7053/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 39.255ms
+2026-02-23 22:51:41.717 +05:30 [DBG] Executed controller factory for controller CityInfo.API.Controllers.CityController (CityInfo.API)
+2026-02-23 22:52:24.932 +05:30 [DBG] Entity Framework Core 8.0.0 initialized 'CityInfoContext' using provider 'Microsoft.EntityFrameworkCore.Sqlite:8.0.0' with options: None
+2026-02-23 22:52:24.972 +05:30 [DBG] Compiling query expression: 
+'DbSet<City>()
+    .OrderBy(c => c.Name)'
+2026-02-23 22:52:25.185 +05:30 [DBG] Generated query execution expression: 
+'queryContext => new SingleQueryingEnumerable<City>(
+    (RelationalQueryContext)queryContext, 
+    RelationalCommandCache.QueryExpression(
+        Projection Mapping:
+            EmptyProjectionMember -> Dictionary<IProperty, int> { [Property: City.Id (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 0], [Property: City.Description (string) MaxLength(200), 1], [Property: City.Name (string) Required MaxLength(50), 2] }
+        SELECT c.Id, c.Description, c.Name
+        FROM Cities AS c
+        ORDER BY c.Name ASC), 
+    null, 
+    Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, City>, 
+    CityInfo.API.DbContexts.CityInfoContext, 
+    False, 
+    False, 
+    True
+)'
+2026-02-23 22:52:25.218 +05:30 [DBG] Creating DbConnection.
+2026-02-23 22:52:25.232 +05:30 [DBG] Created DbConnection. (11ms).
+2026-02-23 22:52:25.240 +05:30 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2026-02-23 22:52:25.274 +05:30 [DBG] Opened connection to database 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db'.
+2026-02-23 22:52:25.286 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-02-23 22:52:25.301 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (11ms).
+2026-02-23 22:52:25.308 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (24ms).
+2026-02-23 22:52:25.323 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."Id", "c"."Description", "c"."Name"
+FROM "Cities" AS "c"
+ORDER BY "c"."Name"
+2026-02-23 22:52:25.380 +05:30 [INF] Executed DbCommand (62ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."Id", "c"."Description", "c"."Name"
+FROM "Cities" AS "c"
+ORDER BY "c"."Name"
+2026-02-23 22:52:25.412 +05:30 [DBG] Context 'CityInfoContext' started tracking 'City' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-23 22:52:25.434 +05:30 [DBG] Context 'CityInfoContext' started tracking 'City' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-23 22:52:25.438 +05:30 [DBG] Context 'CityInfoContext' started tracking 'City' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-23 22:52:25.446 +05:30 [DBG] Closing data reader to 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db'.
+2026-02-23 22:52:25.457 +05:30 [DBG] A data reader for 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db' is being disposed after spending 64ms reading results.
+2026-02-23 22:52:25.470 +05:30 [DBG] Closing connection to database 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db'.
+2026-02-23 22:52:25.477 +05:30 [DBG] Closed connection to database 'main' on server 'CityInfo.db' (7ms).
+2026-02-23 22:52:47.422 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.NewtonsoftJsonOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.XmlDataContractSerializerOutputFormatter"]
+2026-02-23 22:52:47.458 +05:30 [DBG] No information found on request to perform content negotiation.
+2026-02-23 22:52:47.465 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2026-02-23 22:52:47.470 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2026-02-23 22:52:47.476 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.NewtonsoftJsonOutputFormatter' and content type 'application/json' to write the response.
+2026-02-23 22:52:47.489 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[CityInfo.API.Models.CityWithoutPoIDto, CityInfo.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-23 22:52:47.643 +05:30 [INF] Executed action CityInfo.API.Controllers.CityController.GetCities (CityInfo.API) in 70675.2176ms
+2026-02-23 22:52:47.647 +05:30 [INF] Executed endpoint 'CityInfo.API.Controllers.CityController.GetCities (CityInfo.API)'
+2026-02-23 22:52:47.652 +05:30 [DBG] Connection id "0HNJIVVUUHC5F" completed keep alive response.
+2026-02-23 22:52:47.659 +05:30 [DBG] 'CityInfoContext' disposed.
+2026-02-23 22:52:47.668 +05:30 [DBG] Disposing connection to database 'main' on server 'CityInfo.db'.
+2026-02-23 22:52:47.674 +05:30 [DBG] Disposed connection to database 'main' on server 'CityInfo.db' (6ms).
+2026-02-23 22:52:47.678 +05:30 [INF] Request finished HTTP/1.1 GET https://localhost:7053/api/cities - 200 199 application/json; charset=utf-8 71094.5033ms
+2026-02-23 23:02:46.878 +05:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2026-02-23 23:02:46.992 +05:30 [DBG] Hosting starting
+2026-02-23 23:02:47.196 +05:30 [INF] Now listening on: https://localhost:7053
+2026-02-23 23:02:47.200 +05:30 [INF] Now listening on: http://localhost:5171
+2026-02-23 23:02:47.205 +05:30 [DBG] Loaded hosting startup assembly CityInfo.API
+2026-02-23 23:02:47.207 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.ApiEndpointDiscovery
+2026-02-23 23:02:47.211 +05:30 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2026-02-23 23:02:47.214 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2026-02-23 23:02:47.278 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-23 23:02:47.281 +05:30 [INF] Hosting environment: Development
+2026-02-23 23:02:47.283 +05:30 [INF] Content root path: C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API
+2026-02-23 23:02:47.285 +05:30 [DBG] Hosting started
+2026-02-23 23:02:47.462 +05:30 [DBG] Connection id "0HNJJ067PL3LI" accepted.
+2026-02-23 23:02:47.465 +05:30 [DBG] Connection id "0HNJJ067PL3LI" started.
+2026-02-23 23:02:47.470 +05:30 [DBG] Connection id "0HNJJ067PL3LI" received FIN.
+2026-02-23 23:02:47.478 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-02-23 23:02:47.500 +05:30 [DBG] Connection id "0HNJJ067PL3LI" stopped.
+2026-02-23 23:02:47.509 +05:30 [DBG] Connection id "0HNJJ067PL3LI" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-02-23 23:02:48.062 +05:30 [DBG] Connection id "0HNJJ067PL3LJ" accepted.
+2026-02-23 23:02:48.067 +05:30 [DBG] Connection id "0HNJJ067PL3LJ" started.
+2026-02-23 23:02:48.133 +05:30 [DBG] Connection 0HNJJ067PL3LJ established using the following protocol: "Tls13"
+2026-02-23 23:02:48.184 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7053/swagger/index.html - null null
+2026-02-23 23:02:48.351 +05:30 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2026-02-23 23:02:48.386 +05:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2026-02-23 23:02:48.391 +05:30 [DBG] Request did not match any endpoints
+2026-02-23 23:02:48.470 +05:30 [DBG] Response markup is scheduled to include Browser Link script injection.
+2026-02-23 23:02:48.474 +05:30 [DBG] Response markup is scheduled to include browser refresh script injection.
+2026-02-23 23:02:48.498 +05:30 [DBG] Response markup was updated to include Browser Link script injection.
+2026-02-23 23:02:48.501 +05:30 [DBG] Response markup was updated to include browser refresh script injection.
+2026-02-23 23:02:48.515 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7053/swagger/index.html - 200 null text/html;charset=utf-8 332.8421ms
+2026-02-23 23:02:48.708 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7053/_vs/browserLink - null null
+2026-02-23 23:02:48.708 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7053/_framework/aspnetcore-browser-refresh.js - null null
+2026-02-23 23:02:48.737 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7053/_framework/aspnetcore-browser-refresh.js - 200 13760 application/javascript; charset=utf-8 29.2079ms
+2026-02-23 23:02:48.764 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7053/_vs/browserLink - 200 null text/javascript; charset=UTF-8 56.0658ms
+2026-02-23 23:02:49.093 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7053/swagger/v1/swagger.json - null null
+2026-02-23 23:02:49.101 +05:30 [DBG] No candidates found for the request path '/swagger/v1/swagger.json'
+2026-02-23 23:02:49.103 +05:30 [DBG] Request did not match any endpoints
+2026-02-23 23:02:49.212 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7053/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 118.7109ms
+2026-02-23 23:03:15.495 +05:30 [DBG] Connection id "0HNJJ067PL3LK" accepted.
+2026-02-23 23:03:15.496 +05:30 [DBG] Connection id "0HNJJ067PL3LK" received FIN.
+2026-02-23 23:03:15.500 +05:30 [DBG] Connection id "0HNJJ067PL3LK" started.
+2026-02-23 23:03:15.501 +05:30 [DBG] Connection id "0HNJJ067PL3LL" accepted.
+2026-02-23 23:03:15.512 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-02-23 23:03:15.517 +05:30 [DBG] Connection id "0HNJJ067PL3LL" started.
+2026-02-23 23:03:15.528 +05:30 [DBG] Connection id "0HNJJ067PL3LK" stopped.
+2026-02-23 23:03:15.539 +05:30 [DBG] Connection id "0HNJJ067PL3LK" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-02-23 23:03:15.547 +05:30 [DBG] Connection 0HNJJ067PL3LL established using the following protocol: "Tls13"
+2026-02-23 23:03:15.560 +05:30 [INF] Request starting HTTP/1.1 GET https://localhost:7053/api/cities/3 - null null
+2026-02-23 23:03:15.597 +05:30 [DBG] 1 candidate(s) found for the request path '/api/cities/3'
+2026-02-23 23:03:15.613 +05:30 [DBG] Endpoint 'CityInfo.API.Controllers.CityController.GetCity (CityInfo.API)' with route pattern 'api/cities/{id}' is valid for the request path '/api/cities/3'
+2026-02-23 23:03:15.622 +05:30 [DBG] Request matched endpoint 'CityInfo.API.Controllers.CityController.GetCity (CityInfo.API)'
+2026-02-23 23:03:15.635 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-02-23 23:03:15.646 +05:30 [INF] Executing endpoint 'CityInfo.API.Controllers.CityController.GetCity (CityInfo.API)'
+2026-02-23 23:03:15.691 +05:30 [INF] Route matched with {action = "GetCity", controller = "City"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetCity(Int32, Boolean) on controller CityInfo.API.Controllers.CityController (CityInfo.API).
+2026-02-23 23:03:15.698 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-02-23 23:03:15.700 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-02-23 23:03:15.705 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-02-23 23:03:15.710 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-02-23 23:03:15.713 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-02-23 23:03:15.717 +05:30 [DBG] Executing controller factory for controller CityInfo.API.Controllers.CityController (CityInfo.API)
+2026-02-23 23:03:15.855 +05:30 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2026-02-23 23:03:16.066 +05:30 [DBG] Executed controller factory for controller CityInfo.API.Controllers.CityController (CityInfo.API)
+2026-02-23 23:03:16.081 +05:30 [DBG] Attempting to bind parameter 'id' of type 'System.Int32' ...
+2026-02-23 23:03:16.088 +05:30 [DBG] Attempting to bind parameter 'id' of type 'System.Int32' using the name 'id' in request data ...
+2026-02-23 23:03:16.096 +05:30 [DBG] Done attempting to bind parameter 'id' of type 'System.Int32'.
+2026-02-23 23:03:16.103 +05:30 [DBG] Done attempting to bind parameter 'id' of type 'System.Int32'.
+2026-02-23 23:03:16.109 +05:30 [DBG] Attempting to validate the bound parameter 'id' of type 'System.Int32' ...
+2026-02-23 23:03:16.119 +05:30 [DBG] Done attempting to validate the bound parameter 'id' of type 'System.Int32'.
+2026-02-23 23:03:16.131 +05:30 [DBG] Attempting to bind parameter 'includePoI' of type 'System.Boolean' ...
+2026-02-23 23:03:16.137 +05:30 [DBG] Attempting to bind parameter 'includePoI' of type 'System.Boolean' using the name '' in request data ...
+2026-02-23 23:03:16.143 +05:30 [DBG] Could not find a value in the request with name '' for binding parameter 'includePoI' of type 'System.Boolean'.
+2026-02-23 23:03:16.146 +05:30 [DBG] Done attempting to bind parameter 'includePoI' of type 'System.Boolean'.
+2026-02-23 23:03:16.149 +05:30 [DBG] Done attempting to bind parameter 'includePoI' of type 'System.Boolean'.
+2026-02-23 23:03:16.151 +05:30 [DBG] Attempting to validate the bound parameter 'includePoI' of type 'System.Boolean' ...
+2026-02-23 23:03:16.156 +05:30 [DBG] Done attempting to validate the bound parameter 'includePoI' of type 'System.Boolean'.
+2026-02-23 23:03:17.158 +05:30 [DBG] Entity Framework Core 8.0.0 initialized 'CityInfoContext' using provider 'Microsoft.EntityFrameworkCore.Sqlite:8.0.0' with options: None
+2026-02-23 23:03:17.241 +05:30 [DBG] Compiling query expression: 
+'DbSet<City>()
+    .Where(c => c.Id == __cityId_0)
+    .FirstOrDefault()'
+2026-02-23 23:03:17.539 +05:30 [DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync<City>(
+    asyncEnumerable: new SingleQueryingEnumerable<City>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.QueryExpression(
+            Projection Mapping:
+                EmptyProjectionMember -> Dictionary<IProperty, int> { [Property: City.Id (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 0], [Property: City.Description (string) MaxLength(200), 1], [Property: City.Name (string) Required MaxLength(50), 2] }
+            SELECT TOP(1) c.Id, c.Description, c.Name
+            FROM Cities AS c
+            WHERE c.Id == @__cityId_0), 
+        null, 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, City>, 
+        CityInfo.API.DbContexts.CityInfoContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)'
+2026-02-23 23:03:17.592 +05:30 [DBG] Creating DbConnection.
+2026-02-23 23:03:17.610 +05:30 [DBG] Created DbConnection. (14ms).
+2026-02-23 23:03:17.618 +05:30 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2026-02-23 23:03:17.638 +05:30 [DBG] Opened connection to database 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db'.
+2026-02-23 23:03:17.645 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-02-23 23:03:17.658 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (6ms).
+2026-02-23 23:03:17.665 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (20ms).
+2026-02-23 23:03:17.679 +05:30 [DBG] Executing DbCommand [Parameters=[@__cityId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."Id", "c"."Description", "c"."Name"
+FROM "Cities" AS "c"
+WHERE "c"."Id" = @__cityId_0
+LIMIT 1
+2026-02-23 23:03:17.746 +05:30 [INF] Executed DbCommand (67ms) [Parameters=[@__cityId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."Id", "c"."Description", "c"."Name"
+FROM "Cities" AS "c"
+WHERE "c"."Id" = @__cityId_0
+LIMIT 1
+2026-02-23 23:03:17.789 +05:30 [DBG] Context 'CityInfoContext' started tracking 'City' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-23 23:03:17.825 +05:30 [DBG] Closing data reader to 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db'.
+2026-02-23 23:03:17.838 +05:30 [DBG] A data reader for 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db' is being disposed after spending 78ms reading results.
+2026-02-23 23:03:17.846 +05:30 [DBG] Closing connection to database 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db'.
+2026-02-23 23:03:17.854 +05:30 [DBG] Closed connection to database 'main' on server 'CityInfo.db' (8ms).
+2026-02-23 23:03:17.867 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.NewtonsoftJsonOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.XmlDataContractSerializerOutputFormatter"]
+2026-02-23 23:03:17.872 +05:30 [DBG] No information found on request to perform content negotiation.
+2026-02-23 23:03:17.873 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2026-02-23 23:03:17.874 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2026-02-23 23:03:17.876 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.NewtonsoftJsonOutputFormatter' and content type 'application/json' to write the response.
+2026-02-23 23:03:17.879 +05:30 [INF] Executing OkObjectResult, writing value of type 'CityInfo.API.Models.CityWithoutPoIDto'.
+2026-02-23 23:03:17.999 +05:30 [INF] Executed action CityInfo.API.Controllers.CityController.GetCity (CityInfo.API) in 2278.5902ms
+2026-02-23 23:03:18.002 +05:30 [INF] Executed endpoint 'CityInfo.API.Controllers.CityController.GetCity (CityInfo.API)'
+2026-02-23 23:03:18.004 +05:30 [DBG] Connection id "0HNJJ067PL3LL" completed keep alive response.
+2026-02-23 23:03:18.008 +05:30 [DBG] 'CityInfoContext' disposed.
+2026-02-23 23:03:18.015 +05:30 [DBG] Disposing connection to database 'main' on server 'CityInfo.db'.
+2026-02-23 23:03:18.020 +05:30 [DBG] Disposed connection to database 'main' on server 'CityInfo.db' (4ms).
+2026-02-23 23:03:18.023 +05:30 [INF] Request finished HTTP/1.1 GET https://localhost:7053/api/cities/3 - 200 69 application/json; charset=utf-8 2463.49ms
+2026-02-23 23:04:21.549 +05:30 [DBG] Connection id "0HNJJ067PL3LM" accepted.
+2026-02-23 23:04:21.549 +05:30 [DBG] Connection id "0HNJJ067PL3LM" received FIN.
+2026-02-23 23:04:21.559 +05:30 [DBG] Connection id "0HNJJ067PL3LM" started.
+2026-02-23 23:04:21.561 +05:30 [DBG] Connection id "0HNJJ067PL3LN" accepted.
+2026-02-23 23:04:21.572 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-02-23 23:04:21.575 +05:30 [DBG] Connection id "0HNJJ067PL3LN" started.
+2026-02-23 23:04:21.578 +05:30 [DBG] Connection id "0HNJJ067PL3LM" stopped.
+2026-02-23 23:04:21.584 +05:30 [DBG] Connection id "0HNJJ067PL3LM" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-02-23 23:04:21.589 +05:30 [DBG] Connection 0HNJJ067PL3LN established using the following protocol: "Tls13"
+2026-02-23 23:04:21.592 +05:30 [INF] Request starting HTTP/1.1 GET https://localhost:7053/api/cities/3?includepoI=true - null null
+2026-02-23 23:04:21.597 +05:30 [DBG] 1 candidate(s) found for the request path '/api/cities/3'
+2026-02-23 23:04:21.600 +05:30 [DBG] Endpoint 'CityInfo.API.Controllers.CityController.GetCity (CityInfo.API)' with route pattern 'api/cities/{id}' is valid for the request path '/api/cities/3'
+2026-02-23 23:04:21.604 +05:30 [DBG] Request matched endpoint 'CityInfo.API.Controllers.CityController.GetCity (CityInfo.API)'
+2026-02-23 23:04:21.606 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-02-23 23:04:21.608 +05:30 [INF] Executing endpoint 'CityInfo.API.Controllers.CityController.GetCity (CityInfo.API)'
+2026-02-23 23:04:21.611 +05:30 [INF] Route matched with {action = "GetCity", controller = "City"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetCity(Int32, Boolean) on controller CityInfo.API.Controllers.CityController (CityInfo.API).
+2026-02-23 23:04:21.618 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-02-23 23:04:21.622 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-02-23 23:04:21.627 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-02-23 23:04:21.631 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-02-23 23:04:21.634 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-02-23 23:04:21.639 +05:30 [DBG] Executing controller factory for controller CityInfo.API.Controllers.CityController (CityInfo.API)
+2026-02-23 23:04:21.644 +05:30 [DBG] Executed controller factory for controller CityInfo.API.Controllers.CityController (CityInfo.API)
+2026-02-23 23:04:21.655 +05:30 [DBG] Attempting to bind parameter 'id' of type 'System.Int32' ...
+2026-02-23 23:04:21.658 +05:30 [DBG] Attempting to bind parameter 'id' of type 'System.Int32' using the name 'id' in request data ...
+2026-02-23 23:04:21.661 +05:30 [DBG] Done attempting to bind parameter 'id' of type 'System.Int32'.
+2026-02-23 23:04:21.664 +05:30 [DBG] Done attempting to bind parameter 'id' of type 'System.Int32'.
+2026-02-23 23:04:21.667 +05:30 [DBG] Attempting to validate the bound parameter 'id' of type 'System.Int32' ...
+2026-02-23 23:04:21.670 +05:30 [DBG] Done attempting to validate the bound parameter 'id' of type 'System.Int32'.
+2026-02-23 23:04:21.673 +05:30 [DBG] Attempting to bind parameter 'includePoI' of type 'System.Boolean' ...
+2026-02-23 23:04:21.676 +05:30 [DBG] Attempting to bind parameter 'includePoI' of type 'System.Boolean' using the name 'includePoI' in request data ...
+2026-02-23 23:04:21.682 +05:30 [DBG] Done attempting to bind parameter 'includePoI' of type 'System.Boolean'.
+2026-02-23 23:04:21.684 +05:30 [DBG] Done attempting to bind parameter 'includePoI' of type 'System.Boolean'.
+2026-02-23 23:04:21.686 +05:30 [DBG] Attempting to validate the bound parameter 'includePoI' of type 'System.Boolean' ...
+2026-02-23 23:04:21.688 +05:30 [DBG] Done attempting to validate the bound parameter 'includePoI' of type 'System.Boolean'.
+2026-02-23 23:04:21.712 +05:30 [DBG] Entity Framework Core 8.0.0 initialized 'CityInfoContext' using provider 'Microsoft.EntityFrameworkCore.Sqlite:8.0.0' with options: None
+2026-02-23 23:04:21.721 +05:30 [DBG] Compiling query expression: 
+'DbSet<City>()
+    .Include(c => c.PointOfInterest)
+    .Where(c => c.Id == __cityId_0)
+    .FirstOrDefault()'
+2026-02-23 23:04:21.738 +05:30 [DBG] Including navigation: 'City.PointOfInterest'.
+2026-02-23 23:04:21.841 +05:30 [DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync<City>(
+    asyncEnumerable: new SingleQueryingEnumerable<City>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.QueryExpression(
+            Client Projections:
+                0 -> Dictionary<IProperty, int> { [Property: City.Id (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 0], [Property: City.Description (string) MaxLength(200), 1], [Property: City.Name (string) Required MaxLength(50), 2] }
+                1 -> 0
+                2 -> Dictionary<IProperty, int> { [Property: PointOfInterest.Id (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 3], [Property: PointOfInterest.CityId (int) Required FK Index, 4], [Property: PointOfInterest.Description (string) MaxLength(200), 5], [Property: PointOfInterest.Name (string) Required MaxLength(50), 6] }
+                3 -> 3
+            SELECT t.Id, t.Description, t.Name, p.Id, p.CityId, p.Description, p.Name
+            FROM 
+            (
+                SELECT TOP(1) c.Id, c.Description, c.Name
+                FROM Cities AS c
+                WHERE c.Id == @__cityId_0
+            ) AS t
+            LEFT JOIN PointOfInterests AS p ON t.Id == p.CityId
+            ORDER BY t.Id ASC), 
+        null, 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, City>, 
+        CityInfo.API.DbContexts.CityInfoContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)'
+2026-02-23 23:04:21.849 +05:30 [DBG] Creating DbConnection.
+2026-02-23 23:04:21.851 +05:30 [DBG] Created DbConnection. (2ms).
+2026-02-23 23:04:21.854 +05:30 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2026-02-23 23:04:21.856 +05:30 [DBG] Opened connection to database 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db'.
+2026-02-23 23:04:21.859 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-02-23 23:04:21.861 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (1ms).
+2026-02-23 23:04:21.864 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (5ms).
+2026-02-23 23:04:21.866 +05:30 [DBG] Executing DbCommand [Parameters=[@__cityId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "t"."Id", "t"."Description", "t"."Name", "p"."Id", "p"."CityId", "p"."Description", "p"."Name"
+FROM (
+    SELECT "c"."Id", "c"."Description", "c"."Name"
+    FROM "Cities" AS "c"
+    WHERE "c"."Id" = @__cityId_0
+    LIMIT 1
+) AS "t"
+LEFT JOIN "PointOfInterests" AS "p" ON "t"."Id" = "p"."CityId"
+ORDER BY "t"."Id"
+2026-02-23 23:04:21.872 +05:30 [INF] Executed DbCommand (6ms) [Parameters=[@__cityId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "t"."Id", "t"."Description", "t"."Name", "p"."Id", "p"."CityId", "p"."Description", "p"."Name"
+FROM (
+    SELECT "c"."Id", "c"."Description", "c"."Name"
+    FROM "Cities" AS "c"
+    WHERE "c"."Id" = @__cityId_0
+    LIMIT 1
+) AS "t"
+LEFT JOIN "PointOfInterests" AS "p" ON "t"."Id" = "p"."CityId"
+ORDER BY "t"."Id"
+2026-02-23 23:04:21.876 +05:30 [DBG] Context 'CityInfoContext' started tracking 'City' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-23 23:04:21.904 +05:30 [DBG] Context 'CityInfoContext' started tracking 'PointOfInterest' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-23 23:04:21.913 +05:30 [DBG] Context 'CityInfoContext' started tracking 'PointOfInterest' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-23 23:04:21.916 +05:30 [DBG] Closing data reader to 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db'.
+2026-02-23 23:04:21.919 +05:30 [DBG] A data reader for 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db' is being disposed after spending 42ms reading results.
+2026-02-23 23:04:21.922 +05:30 [DBG] Closing connection to database 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db'.
+2026-02-23 23:04:21.924 +05:30 [DBG] Closed connection to database 'main' on server 'CityInfo.db' (2ms).
+2026-02-23 23:04:21.929 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.NewtonsoftJsonOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.XmlDataContractSerializerOutputFormatter"]
+2026-02-23 23:04:21.933 +05:30 [DBG] No information found on request to perform content negotiation.
+2026-02-23 23:04:21.934 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2026-02-23 23:04:21.935 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2026-02-23 23:04:21.937 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.NewtonsoftJsonOutputFormatter' and content type 'application/json' to write the response.
+2026-02-23 23:04:21.939 +05:30 [INF] Executing OkObjectResult, writing value of type 'CityInfo.API.Models.CityDto'.
+2026-02-23 23:04:21.955 +05:30 [INF] Executed action CityInfo.API.Controllers.CityController.GetCity (CityInfo.API) in 316.2917ms
+2026-02-23 23:04:21.958 +05:30 [INF] Executed endpoint 'CityInfo.API.Controllers.CityController.GetCity (CityInfo.API)'
+2026-02-23 23:04:21.960 +05:30 [DBG] Connection id "0HNJJ067PL3LN" completed keep alive response.
+2026-02-23 23:04:21.962 +05:30 [DBG] 'CityInfoContext' disposed.
+2026-02-23 23:04:21.966 +05:30 [DBG] Disposing connection to database 'main' on server 'CityInfo.db'.
+2026-02-23 23:04:21.968 +05:30 [DBG] Disposed connection to database 'main' on server 'CityInfo.db' (1ms).
+2026-02-23 23:04:21.970 +05:30 [INF] Request finished HTTP/1.1 GET https://localhost:7053/api/cities/3?includepoI=true - 200 93 application/json; charset=utf-8 378.3879ms
+2026-02-23 23:04:50.112 +05:30 [INF] Request starting HTTP/1.1 GET https://localhost:7053/api/cities/3?includePoI=true - null null
+2026-02-23 23:04:50.117 +05:30 [DBG] 1 candidate(s) found for the request path '/api/cities/3'
+2026-02-23 23:04:50.120 +05:30 [DBG] Endpoint 'CityInfo.API.Controllers.CityController.GetCity (CityInfo.API)' with route pattern 'api/cities/{id}' is valid for the request path '/api/cities/3'
+2026-02-23 23:04:50.125 +05:30 [DBG] Request matched endpoint 'CityInfo.API.Controllers.CityController.GetCity (CityInfo.API)'
+2026-02-23 23:04:50.128 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-02-23 23:04:50.129 +05:30 [INF] Executing endpoint 'CityInfo.API.Controllers.CityController.GetCity (CityInfo.API)'
+2026-02-23 23:04:50.132 +05:30 [INF] Route matched with {action = "GetCity", controller = "City"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetCity(Int32, Boolean) on controller CityInfo.API.Controllers.CityController (CityInfo.API).
+2026-02-23 23:04:50.138 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-02-23 23:04:50.141 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-02-23 23:04:50.145 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-02-23 23:04:50.148 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-02-23 23:04:50.151 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-02-23 23:04:50.154 +05:30 [DBG] Executing controller factory for controller CityInfo.API.Controllers.CityController (CityInfo.API)
+2026-02-23 23:04:50.161 +05:30 [DBG] Executed controller factory for controller CityInfo.API.Controllers.CityController (CityInfo.API)
+2026-02-23 23:04:50.164 +05:30 [DBG] Attempting to bind parameter 'id' of type 'System.Int32' ...
+2026-02-23 23:04:50.167 +05:30 [DBG] Attempting to bind parameter 'id' of type 'System.Int32' using the name 'id' in request data ...
+2026-02-23 23:04:50.172 +05:30 [DBG] Done attempting to bind parameter 'id' of type 'System.Int32'.
+2026-02-23 23:04:50.175 +05:30 [DBG] Done attempting to bind parameter 'id' of type 'System.Int32'.
+2026-02-23 23:04:50.177 +05:30 [DBG] Attempting to validate the bound parameter 'id' of type 'System.Int32' ...
+2026-02-23 23:04:50.181 +05:30 [DBG] Done attempting to validate the bound parameter 'id' of type 'System.Int32'.
+2026-02-23 23:04:50.185 +05:30 [DBG] Attempting to bind parameter 'includePoI' of type 'System.Boolean' ...
+2026-02-23 23:04:50.188 +05:30 [DBG] Attempting to bind parameter 'includePoI' of type 'System.Boolean' using the name 'includePoI' in request data ...
+2026-02-23 23:04:50.192 +05:30 [DBG] Done attempting to bind parameter 'includePoI' of type 'System.Boolean'.
+2026-02-23 23:04:50.194 +05:30 [DBG] Done attempting to bind parameter 'includePoI' of type 'System.Boolean'.
+2026-02-23 23:04:50.197 +05:30 [DBG] Attempting to validate the bound parameter 'includePoI' of type 'System.Boolean' ...
+2026-02-23 23:04:50.199 +05:30 [DBG] Done attempting to validate the bound parameter 'includePoI' of type 'System.Boolean'.
+2026-02-23 23:04:50.284 +05:30 [DBG] Entity Framework Core 8.0.0 initialized 'CityInfoContext' using provider 'Microsoft.EntityFrameworkCore.Sqlite:8.0.0' with options: None
+2026-02-23 23:04:50.293 +05:30 [DBG] Creating DbConnection.
+2026-02-23 23:04:50.294 +05:30 [DBG] Created DbConnection. (1ms).
+2026-02-23 23:04:50.295 +05:30 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2026-02-23 23:04:50.297 +05:30 [DBG] Opened connection to database 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db'.
+2026-02-23 23:04:50.299 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-02-23 23:04:50.301 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (2ms).
+2026-02-23 23:04:50.303 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (4ms).
+2026-02-23 23:04:50.305 +05:30 [DBG] Executing DbCommand [Parameters=[@__cityId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "t"."Id", "t"."Description", "t"."Name", "p"."Id", "p"."CityId", "p"."Description", "p"."Name"
+FROM (
+    SELECT "c"."Id", "c"."Description", "c"."Name"
+    FROM "Cities" AS "c"
+    WHERE "c"."Id" = @__cityId_0
+    LIMIT 1
+) AS "t"
+LEFT JOIN "PointOfInterests" AS "p" ON "t"."Id" = "p"."CityId"
+ORDER BY "t"."Id"
+2026-02-23 23:04:50.308 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[@__cityId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "t"."Id", "t"."Description", "t"."Name", "p"."Id", "p"."CityId", "p"."Description", "p"."Name"
+FROM (
+    SELECT "c"."Id", "c"."Description", "c"."Name"
+    FROM "Cities" AS "c"
+    WHERE "c"."Id" = @__cityId_0
+    LIMIT 1
+) AS "t"
+LEFT JOIN "PointOfInterests" AS "p" ON "t"."Id" = "p"."CityId"
+ORDER BY "t"."Id"
+2026-02-23 23:04:50.311 +05:30 [DBG] Context 'CityInfoContext' started tracking 'City' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-23 23:04:50.313 +05:30 [DBG] Context 'CityInfoContext' started tracking 'PointOfInterest' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-23 23:04:50.316 +05:30 [DBG] Context 'CityInfoContext' started tracking 'PointOfInterest' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-23 23:04:50.318 +05:30 [DBG] Closing data reader to 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db'.
+2026-02-23 23:04:50.321 +05:30 [DBG] A data reader for 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db' is being disposed after spending 9ms reading results.
+2026-02-23 23:04:50.324 +05:30 [DBG] Closing connection to database 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db'.
+2026-02-23 23:04:50.326 +05:30 [DBG] Closed connection to database 'main' on server 'CityInfo.db' (1ms).
+2026-02-23 23:04:50.329 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.NewtonsoftJsonOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.XmlDataContractSerializerOutputFormatter"]
+2026-02-23 23:04:50.332 +05:30 [DBG] No information found on request to perform content negotiation.
+2026-02-23 23:04:50.333 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2026-02-23 23:04:50.334 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2026-02-23 23:04:50.335 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.NewtonsoftJsonOutputFormatter' and content type 'application/json' to write the response.
+2026-02-23 23:04:50.337 +05:30 [INF] Executing OkObjectResult, writing value of type 'CityInfo.API.Models.CityDto'.
+2026-02-23 23:04:50.339 +05:30 [INF] Executed action CityInfo.API.Controllers.CityController.GetCity (CityInfo.API) in 185.4584ms
+2026-02-23 23:04:50.341 +05:30 [INF] Executed endpoint 'CityInfo.API.Controllers.CityController.GetCity (CityInfo.API)'
+2026-02-23 23:04:50.342 +05:30 [DBG] Connection id "0HNJJ067PL3LN" completed keep alive response.
+2026-02-23 23:04:50.344 +05:30 [DBG] 'CityInfoContext' disposed.
+2026-02-23 23:04:50.346 +05:30 [DBG] Disposing connection to database 'main' on server 'CityInfo.db'.
+2026-02-23 23:04:50.349 +05:30 [DBG] Disposed connection to database 'main' on server 'CityInfo.db' (2ms).
+2026-02-23 23:04:50.351 +05:30 [INF] Request finished HTTP/1.1 GET https://localhost:7053/api/cities/3?includePoI=true - 200 93 application/json; charset=utf-8 238.5834ms
+2026-02-23 23:05:01.249 +05:30 [DBG] Connection id "0HNJJ067PL3LJ" is closing.
+2026-02-23 23:05:01.251 +05:30 [DBG] Connection id "0HNJJ067PL3LJ" is closed. The last processed stream ID was 7.
+2026-02-23 23:05:01.256 +05:30 [DBG] Connection id "0HNJJ067PL3LJ" received FIN.
+2026-02-23 23:05:01.258 +05:30 [DBG] The connection queue processing loop for 0HNJJ067PL3LJ completed.
+2026-02-23 23:05:01.259 +05:30 [DBG] Connection id "0HNJJ067PL3LJ" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-02-23 23:05:01.280 +05:30 [DBG] Connection id "0HNJJ067PL3LJ" stopped.
+2026-02-23 23:05:28.476 +05:30 [DBG] Connection id "0HNJJ067PL3LL" disconnecting.
+2026-02-23 23:05:28.480 +05:30 [DBG] Connection id "0HNJJ067PL3LL" stopped.
+2026-02-23 23:05:28.486 +05:30 [DBG] Connection id "0HNJJ067PL3LL" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-02-23 23:07:01.286 +05:30 [DBG] Connection id "0HNJJ067PL3LN" disconnecting.
+2026-02-23 23:07:01.290 +05:30 [DBG] Connection id "0HNJJ067PL3LN" stopped.
+2026-02-23 23:07:01.293 +05:30 [DBG] Connection id "0HNJJ067PL3LN" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-02-23 23:07:24.494 +05:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2026-02-23 23:07:24.903 +05:30 [DBG] Hosting starting
+2026-02-23 23:07:25.365 +05:30 [INF] Now listening on: https://localhost:7053
+2026-02-23 23:07:25.377 +05:30 [INF] Now listening on: http://localhost:5171
+2026-02-23 23:07:25.379 +05:30 [DBG] Loaded hosting startup assembly CityInfo.API
+2026-02-23 23:07:25.383 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.ApiEndpointDiscovery
+2026-02-23 23:07:25.385 +05:30 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2026-02-23 23:07:25.389 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2026-02-23 23:07:25.493 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-23 23:07:25.496 +05:30 [INF] Hosting environment: Development
+2026-02-23 23:07:25.498 +05:30 [INF] Content root path: C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API
+2026-02-23 23:07:25.501 +05:30 [DBG] Hosting started
+2026-02-23 23:07:25.570 +05:30 [DBG] Connection id "0HNJJ08QLSM9F" accepted.
+2026-02-23 23:07:25.570 +05:30 [DBG] Connection id "0HNJJ08QLSM9G" accepted.
+2026-02-23 23:07:25.593 +05:30 [DBG] Connection id "0HNJJ08QLSM9G" received FIN.
+2026-02-23 23:07:25.593 +05:30 [DBG] Connection id "0HNJJ08QLSM9F" received FIN.
+2026-02-23 23:07:25.593 +05:30 [DBG] Connection id "0HNJJ08QLSM9F" started.
+2026-02-23 23:07:25.610 +05:30 [DBG] Connection id "0HNJJ08QLSM9G" started.
+2026-02-23 23:07:25.721 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-02-23 23:07:25.721 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-02-23 23:07:25.806 +05:30 [DBG] Connection id "0HNJJ08QLSM9F" stopped.
+2026-02-23 23:07:25.806 +05:30 [DBG] Connection id "0HNJJ08QLSM9G" stopped.
+2026-02-23 23:07:25.824 +05:30 [DBG] Connection id "0HNJJ08QLSM9G" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-02-23 23:07:25.824 +05:30 [DBG] Connection id "0HNJJ08QLSM9F" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-02-23 23:07:26.870 +05:30 [DBG] Connection id "0HNJJ08QLSM9H" accepted.
+2026-02-23 23:07:26.878 +05:30 [DBG] Connection id "0HNJJ08QLSM9H" started.
+2026-02-23 23:07:27.018 +05:30 [DBG] Connection 0HNJJ08QLSM9H established using the following protocol: "Tls13"
+2026-02-23 23:07:27.116 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7053/swagger/index.html - null null
+2026-02-23 23:07:27.694 +05:30 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2026-02-23 23:07:27.735 +05:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2026-02-23 23:07:27.743 +05:30 [DBG] Request did not match any endpoints
+2026-02-23 23:07:27.872 +05:30 [DBG] Response markup is scheduled to include Browser Link script injection.
+2026-02-23 23:07:27.880 +05:30 [DBG] Response markup is scheduled to include browser refresh script injection.
+2026-02-23 23:07:27.924 +05:30 [DBG] Response markup was updated to include Browser Link script injection.
+2026-02-23 23:07:27.931 +05:30 [DBG] Response markup was updated to include browser refresh script injection.
+2026-02-23 23:07:27.951 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7053/swagger/index.html - 200 null text/html;charset=utf-8 845.7088ms
+2026-02-23 23:07:27.985 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7053/_framework/aspnetcore-browser-refresh.js - null null
+2026-02-23 23:07:27.986 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7053/_vs/browserLink - null null
+2026-02-23 23:07:28.070 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7053/_framework/aspnetcore-browser-refresh.js - 200 13760 application/javascript; charset=utf-8 86.6934ms
+2026-02-23 23:07:28.399 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7053/_vs/browserLink - 200 null text/javascript; charset=UTF-8 416.2339ms
+2026-02-23 23:07:28.517 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7053/swagger/v1/swagger.json - null null
+2026-02-23 23:07:28.666 +05:30 [DBG] No candidates found for the request path '/swagger/v1/swagger.json'
+2026-02-23 23:07:28.671 +05:30 [DBG] Request did not match any endpoints
+2026-02-23 23:07:28.778 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7053/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 260.9548ms
+2026-02-23 23:07:32.987 +05:30 [DBG] Connection id "0HNJJ08QLSM9I" received FIN.
+2026-02-23 23:07:33.044 +05:30 [DBG] Connection id "0HNJJ08QLSM9I" accepted.
+2026-02-23 23:07:33.058 +05:30 [DBG] Connection id "0HNJJ08QLSM9J" accepted.
+2026-02-23 23:07:33.058 +05:30 [DBG] Connection id "0HNJJ08QLSM9I" started.
+2026-02-23 23:07:33.060 +05:30 [DBG] Connection id "0HNJJ08QLSM9J" started.
+2026-02-23 23:07:33.108 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-02-23 23:07:33.254 +05:30 [DBG] Connection 0HNJJ08QLSM9J established using the following protocol: "Tls13"
+2026-02-23 23:07:33.345 +05:30 [DBG] Connection id "0HNJJ08QLSM9I" stopped.
+2026-02-23 23:07:33.357 +05:30 [DBG] Connection id "0HNJJ08QLSM9I" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-02-23 23:07:33.357 +05:30 [INF] Request starting HTTP/1.1 GET https://localhost:7053/api/cities/3?includepoI=true - null null
+2026-02-23 23:07:33.388 +05:30 [DBG] 1 candidate(s) found for the request path '/api/cities/3'
+2026-02-23 23:07:33.400 +05:30 [DBG] Endpoint 'CityInfo.API.Controllers.CityController.GetCity (CityInfo.API)' with route pattern 'api/cities/{id}' is valid for the request path '/api/cities/3'
+2026-02-23 23:07:33.409 +05:30 [DBG] Request matched endpoint 'CityInfo.API.Controllers.CityController.GetCity (CityInfo.API)'
+2026-02-23 23:07:33.417 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-02-23 23:07:33.424 +05:30 [INF] Executing endpoint 'CityInfo.API.Controllers.CityController.GetCity (CityInfo.API)'
+2026-02-23 23:07:33.537 +05:30 [INF] Route matched with {action = "GetCity", controller = "City"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetCity(Int32, Boolean) on controller CityInfo.API.Controllers.CityController (CityInfo.API).
+2026-02-23 23:07:33.552 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-02-23 23:07:33.567 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-02-23 23:07:33.575 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-02-23 23:07:33.586 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-02-23 23:07:33.591 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-02-23 23:07:33.603 +05:30 [DBG] Executing controller factory for controller CityInfo.API.Controllers.CityController (CityInfo.API)
+2026-02-23 23:07:37.290 +05:30 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2026-02-23 23:07:37.578 +05:30 [DBG] Executed controller factory for controller CityInfo.API.Controllers.CityController (CityInfo.API)
+2026-02-23 23:07:37.594 +05:30 [DBG] Attempting to bind parameter 'id' of type 'System.Int32' ...
+2026-02-23 23:07:37.602 +05:30 [DBG] Attempting to bind parameter 'id' of type 'System.Int32' using the name 'id' in request data ...
+2026-02-23 23:07:37.610 +05:30 [DBG] Done attempting to bind parameter 'id' of type 'System.Int32'.
+2026-02-23 23:07:37.616 +05:30 [DBG] Done attempting to bind parameter 'id' of type 'System.Int32'.
+2026-02-23 23:07:37.620 +05:30 [DBG] Attempting to validate the bound parameter 'id' of type 'System.Int32' ...
+2026-02-23 23:07:37.633 +05:30 [DBG] Done attempting to validate the bound parameter 'id' of type 'System.Int32'.
+2026-02-23 23:07:37.640 +05:30 [DBG] Attempting to bind parameter 'includePoI' of type 'System.Boolean' ...
+2026-02-23 23:07:37.645 +05:30 [DBG] Attempting to bind parameter 'includePoI' of type 'System.Boolean' using the name 'includePoI' in request data ...
+2026-02-23 23:07:37.649 +05:30 [DBG] Done attempting to bind parameter 'includePoI' of type 'System.Boolean'.
+2026-02-23 23:07:37.653 +05:30 [DBG] Done attempting to bind parameter 'includePoI' of type 'System.Boolean'.
+2026-02-23 23:07:37.656 +05:30 [DBG] Attempting to validate the bound parameter 'includePoI' of type 'System.Boolean' ...
+2026-02-23 23:07:37.659 +05:30 [DBG] Done attempting to validate the bound parameter 'includePoI' of type 'System.Boolean'.
+2026-02-23 23:07:39.400 +05:30 [DBG] Entity Framework Core 8.0.0 initialized 'CityInfoContext' using provider 'Microsoft.EntityFrameworkCore.Sqlite:8.0.0' with options: None
+2026-02-23 23:07:39.549 +05:30 [DBG] Compiling query expression: 
+'DbSet<City>()
+    .Include(c => c.PointOfInterest)
+    .Where(c => c.Id == __cityId_0)
+    .FirstOrDefault()'
+2026-02-23 23:07:39.647 +05:30 [DBG] Including navigation: 'City.PointOfInterest'.
+2026-02-23 23:07:40.202 +05:30 [DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync<City>(
+    asyncEnumerable: new SingleQueryingEnumerable<City>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.QueryExpression(
+            Client Projections:
+                0 -> Dictionary<IProperty, int> { [Property: City.Id (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 0], [Property: City.Description (string) MaxLength(200), 1], [Property: City.Name (string) Required MaxLength(50), 2] }
+                1 -> 0
+                2 -> Dictionary<IProperty, int> { [Property: PointOfInterest.Id (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 3], [Property: PointOfInterest.CityId (int) Required FK Index, 4], [Property: PointOfInterest.Description (string) MaxLength(200), 5], [Property: PointOfInterest.Name (string) Required MaxLength(50), 6] }
+                3 -> 3
+            SELECT t.Id, t.Description, t.Name, p.Id, p.CityId, p.Description, p.Name
+            FROM 
+            (
+                SELECT TOP(1) c.Id, c.Description, c.Name
+                FROM Cities AS c
+                WHERE c.Id == @__cityId_0
+            ) AS t
+            LEFT JOIN PointOfInterests AS p ON t.Id == p.CityId
+            ORDER BY t.Id ASC), 
+        null, 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, City>, 
+        CityInfo.API.DbContexts.CityInfoContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)'
+2026-02-23 23:07:40.293 +05:30 [DBG] Creating DbConnection.
+2026-02-23 23:07:40.320 +05:30 [DBG] Created DbConnection. (20ms).
+2026-02-23 23:07:40.334 +05:30 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2026-02-23 23:07:40.366 +05:30 [DBG] Opened connection to database 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db'.
+2026-02-23 23:07:40.381 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-02-23 23:07:40.403 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (17ms).
+2026-02-23 23:07:40.417 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (37ms).
+2026-02-23 23:07:40.442 +05:30 [DBG] Executing DbCommand [Parameters=[@__cityId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "t"."Id", "t"."Description", "t"."Name", "p"."Id", "p"."CityId", "p"."Description", "p"."Name"
+FROM (
+    SELECT "c"."Id", "c"."Description", "c"."Name"
+    FROM "Cities" AS "c"
+    WHERE "c"."Id" = @__cityId_0
+    LIMIT 1
+) AS "t"
+LEFT JOIN "PointOfInterests" AS "p" ON "t"."Id" = "p"."CityId"
+ORDER BY "t"."Id"
+2026-02-23 23:07:40.537 +05:30 [INF] Executed DbCommand (96ms) [Parameters=[@__cityId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "t"."Id", "t"."Description", "t"."Name", "p"."Id", "p"."CityId", "p"."Description", "p"."Name"
+FROM (
+    SELECT "c"."Id", "c"."Description", "c"."Name"
+    FROM "Cities" AS "c"
+    WHERE "c"."Id" = @__cityId_0
+    LIMIT 1
+) AS "t"
+LEFT JOIN "PointOfInterests" AS "p" ON "t"."Id" = "p"."CityId"
+ORDER BY "t"."Id"
+2026-02-23 23:07:40.591 +05:30 [DBG] Context 'CityInfoContext' started tracking 'City' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-23 23:07:40.651 +05:30 [DBG] Context 'CityInfoContext' started tracking 'PointOfInterest' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-23 23:07:40.661 +05:30 [DBG] Context 'CityInfoContext' started tracking 'PointOfInterest' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-23 23:07:40.674 +05:30 [DBG] Closing data reader to 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db'.
+2026-02-23 23:07:40.685 +05:30 [DBG] A data reader for 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db' is being disposed after spending 134ms reading results.
+2026-02-23 23:07:40.699 +05:30 [DBG] Closing connection to database 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db'.
+2026-02-23 23:07:40.717 +05:30 [DBG] Closed connection to database 'main' on server 'CityInfo.db' (16ms).
+2026-02-23 23:07:40.742 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.NewtonsoftJsonOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.XmlDataContractSerializerOutputFormatter"]
+2026-02-23 23:07:40.753 +05:30 [DBG] No information found on request to perform content negotiation.
+2026-02-23 23:07:40.755 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2026-02-23 23:07:40.757 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2026-02-23 23:07:40.759 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.NewtonsoftJsonOutputFormatter' and content type 'application/json' to write the response.
+2026-02-23 23:07:40.761 +05:30 [INF] Executing OkObjectResult, writing value of type 'CityInfo.API.Models.CityDto'.
+2026-02-23 23:07:40.992 +05:30 [INF] Executed action CityInfo.API.Controllers.CityController.GetCity (CityInfo.API) in 7392.3825ms
+2026-02-23 23:07:40.995 +05:30 [INF] Executed endpoint 'CityInfo.API.Controllers.CityController.GetCity (CityInfo.API)'
+2026-02-23 23:07:40.998 +05:30 [DBG] Connection id "0HNJJ08QLSM9J" completed keep alive response.
+2026-02-23 23:07:41.003 +05:30 [DBG] 'CityInfoContext' disposed.
+2026-02-23 23:07:41.011 +05:30 [DBG] Disposing connection to database 'main' on server 'CityInfo.db'.
+2026-02-23 23:07:41.019 +05:30 [DBG] Disposed connection to database 'main' on server 'CityInfo.db' (8ms).
+2026-02-23 23:07:41.024 +05:30 [INF] Request finished HTTP/1.1 GET https://localhost:7053/api/cities/3?includepoI=true - 200 93 application/json; charset=utf-8 7666.4805ms
+2026-02-23 23:07:48.597 +05:30 [INF] Request starting HTTP/1.1 GET https://localhost:7053/api/cities/3?includePoI=true - null null
+2026-02-23 23:07:48.602 +05:30 [DBG] 1 candidate(s) found for the request path '/api/cities/3'
+2026-02-23 23:07:48.607 +05:30 [DBG] Endpoint 'CityInfo.API.Controllers.CityController.GetCity (CityInfo.API)' with route pattern 'api/cities/{id}' is valid for the request path '/api/cities/3'
+2026-02-23 23:07:48.612 +05:30 [DBG] Request matched endpoint 'CityInfo.API.Controllers.CityController.GetCity (CityInfo.API)'
+2026-02-23 23:07:48.615 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-02-23 23:07:48.617 +05:30 [INF] Executing endpoint 'CityInfo.API.Controllers.CityController.GetCity (CityInfo.API)'
+2026-02-23 23:07:48.619 +05:30 [INF] Route matched with {action = "GetCity", controller = "City"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetCity(Int32, Boolean) on controller CityInfo.API.Controllers.CityController (CityInfo.API).
+2026-02-23 23:07:48.622 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-02-23 23:07:48.628 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-02-23 23:07:48.631 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-02-23 23:07:48.634 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-02-23 23:07:48.637 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-02-23 23:07:48.640 +05:30 [DBG] Executing controller factory for controller CityInfo.API.Controllers.CityController (CityInfo.API)
+2026-02-23 23:07:51.108 +05:30 [DBG] Executed controller factory for controller CityInfo.API.Controllers.CityController (CityInfo.API)
+2026-02-23 23:07:51.114 +05:30 [DBG] Attempting to bind parameter 'id' of type 'System.Int32' ...
+2026-02-23 23:07:51.117 +05:30 [DBG] Attempting to bind parameter 'id' of type 'System.Int32' using the name 'id' in request data ...
+2026-02-23 23:07:51.120 +05:30 [DBG] Done attempting to bind parameter 'id' of type 'System.Int32'.
+2026-02-23 23:07:51.124 +05:30 [DBG] Done attempting to bind parameter 'id' of type 'System.Int32'.
+2026-02-23 23:07:51.126 +05:30 [DBG] Attempting to validate the bound parameter 'id' of type 'System.Int32' ...
+2026-02-23 23:07:51.129 +05:30 [DBG] Done attempting to validate the bound parameter 'id' of type 'System.Int32'.
+2026-02-23 23:07:51.131 +05:30 [DBG] Attempting to bind parameter 'includePoI' of type 'System.Boolean' ...
+2026-02-23 23:07:51.133 +05:30 [DBG] Attempting to bind parameter 'includePoI' of type 'System.Boolean' using the name 'includePoI' in request data ...
+2026-02-23 23:07:51.135 +05:30 [DBG] Done attempting to bind parameter 'includePoI' of type 'System.Boolean'.
+2026-02-23 23:07:51.138 +05:30 [DBG] Done attempting to bind parameter 'includePoI' of type 'System.Boolean'.
+2026-02-23 23:07:51.140 +05:30 [DBG] Attempting to validate the bound parameter 'includePoI' of type 'System.Boolean' ...
+2026-02-23 23:07:51.142 +05:30 [DBG] Done attempting to validate the bound parameter 'includePoI' of type 'System.Boolean'.
+2026-02-23 23:07:51.183 +05:30 [DBG] Entity Framework Core 8.0.0 initialized 'CityInfoContext' using provider 'Microsoft.EntityFrameworkCore.Sqlite:8.0.0' with options: None
+2026-02-23 23:07:51.199 +05:30 [DBG] Creating DbConnection.
+2026-02-23 23:07:51.202 +05:30 [DBG] Created DbConnection. (2ms).
+2026-02-23 23:07:51.205 +05:30 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2026-02-23 23:07:51.211 +05:30 [DBG] Opened connection to database 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db'.
+2026-02-23 23:07:51.216 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-02-23 23:07:51.219 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (3ms).
+2026-02-23 23:07:51.223 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (7ms).
+2026-02-23 23:07:51.228 +05:30 [DBG] Executing DbCommand [Parameters=[@__cityId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "t"."Id", "t"."Description", "t"."Name", "p"."Id", "p"."CityId", "p"."Description", "p"."Name"
+FROM (
+    SELECT "c"."Id", "c"."Description", "c"."Name"
+    FROM "Cities" AS "c"
+    WHERE "c"."Id" = @__cityId_0
+    LIMIT 1
+) AS "t"
+LEFT JOIN "PointOfInterests" AS "p" ON "t"."Id" = "p"."CityId"
+ORDER BY "t"."Id"
+2026-02-23 23:07:51.235 +05:30 [INF] Executed DbCommand (7ms) [Parameters=[@__cityId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "t"."Id", "t"."Description", "t"."Name", "p"."Id", "p"."CityId", "p"."Description", "p"."Name"
+FROM (
+    SELECT "c"."Id", "c"."Description", "c"."Name"
+    FROM "Cities" AS "c"
+    WHERE "c"."Id" = @__cityId_0
+    LIMIT 1
+) AS "t"
+LEFT JOIN "PointOfInterests" AS "p" ON "t"."Id" = "p"."CityId"
+ORDER BY "t"."Id"
+2026-02-23 23:07:51.241 +05:30 [DBG] Context 'CityInfoContext' started tracking 'City' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-23 23:07:51.246 +05:30 [DBG] Context 'CityInfoContext' started tracking 'PointOfInterest' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-23 23:07:51.249 +05:30 [DBG] Context 'CityInfoContext' started tracking 'PointOfInterest' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-23 23:07:51.251 +05:30 [DBG] Closing data reader to 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db'.
+2026-02-23 23:07:51.254 +05:30 [DBG] A data reader for 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db' is being disposed after spending 13ms reading results.
+2026-02-23 23:07:51.262 +05:30 [DBG] Closing connection to database 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db'.
+2026-02-23 23:07:51.265 +05:30 [DBG] Closed connection to database 'main' on server 'CityInfo.db' (3ms).
+2026-02-23 23:07:51.270 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.NewtonsoftJsonOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.XmlDataContractSerializerOutputFormatter"]
+2026-02-23 23:07:51.283 +05:30 [DBG] No information found on request to perform content negotiation.
+2026-02-23 23:07:51.285 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2026-02-23 23:07:51.288 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2026-02-23 23:07:51.291 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.NewtonsoftJsonOutputFormatter' and content type 'application/json' to write the response.
+2026-02-23 23:07:51.297 +05:30 [INF] Executing OkObjectResult, writing value of type 'CityInfo.API.Models.CityDto'.
+2026-02-23 23:07:51.301 +05:30 [INF] Executed action CityInfo.API.Controllers.CityController.GetCity (CityInfo.API) in 2661.4102ms
+2026-02-23 23:07:51.305 +05:30 [INF] Executed endpoint 'CityInfo.API.Controllers.CityController.GetCity (CityInfo.API)'
+2026-02-23 23:07:51.309 +05:30 [DBG] Connection id "0HNJJ08QLSM9J" completed keep alive response.
+2026-02-23 23:07:51.312 +05:30 [DBG] 'CityInfoContext' disposed.
+2026-02-23 23:07:51.313 +05:30 [DBG] Disposing connection to database 'main' on server 'CityInfo.db'.
+2026-02-23 23:07:51.316 +05:30 [DBG] Disposed connection to database 'main' on server 'CityInfo.db' (2ms).
+2026-02-23 23:07:51.319 +05:30 [INF] Request finished HTTP/1.1 GET https://localhost:7053/api/cities/3?includePoI=true - 200 93 application/json; charset=utf-8 2722.2919ms
+2026-02-23 23:08:03.971 +05:30 [INF] Request starting HTTP/1.1 GET https://localhost:7053/api/cities/1?includePoI=true - null null
+2026-02-23 23:08:03.977 +05:30 [DBG] 1 candidate(s) found for the request path '/api/cities/1'
+2026-02-23 23:08:03.980 +05:30 [DBG] Endpoint 'CityInfo.API.Controllers.CityController.GetCity (CityInfo.API)' with route pattern 'api/cities/{id}' is valid for the request path '/api/cities/1'
+2026-02-23 23:08:03.985 +05:30 [DBG] Request matched endpoint 'CityInfo.API.Controllers.CityController.GetCity (CityInfo.API)'
+2026-02-23 23:08:03.986 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-02-23 23:08:03.988 +05:30 [INF] Executing endpoint 'CityInfo.API.Controllers.CityController.GetCity (CityInfo.API)'
+2026-02-23 23:08:03.989 +05:30 [INF] Route matched with {action = "GetCity", controller = "City"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetCity(Int32, Boolean) on controller CityInfo.API.Controllers.CityController (CityInfo.API).
+2026-02-23 23:08:03.992 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-02-23 23:08:03.995 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-02-23 23:08:03.997 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-02-23 23:08:04.000 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-02-23 23:08:04.002 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-02-23 23:08:04.005 +05:30 [DBG] Executing controller factory for controller CityInfo.API.Controllers.CityController (CityInfo.API)
+2026-02-23 23:08:09.428 +05:30 [DBG] Executed controller factory for controller CityInfo.API.Controllers.CityController (CityInfo.API)
+2026-02-23 23:08:09.432 +05:30 [DBG] Attempting to bind parameter 'id' of type 'System.Int32' ...
+2026-02-23 23:08:09.435 +05:30 [DBG] Attempting to bind parameter 'id' of type 'System.Int32' using the name 'id' in request data ...
+2026-02-23 23:08:09.437 +05:30 [DBG] Done attempting to bind parameter 'id' of type 'System.Int32'.
+2026-02-23 23:08:09.440 +05:30 [DBG] Done attempting to bind parameter 'id' of type 'System.Int32'.
+2026-02-23 23:08:09.442 +05:30 [DBG] Attempting to validate the bound parameter 'id' of type 'System.Int32' ...
+2026-02-23 23:08:09.444 +05:30 [DBG] Done attempting to validate the bound parameter 'id' of type 'System.Int32'.
+2026-02-23 23:08:09.447 +05:30 [DBG] Attempting to bind parameter 'includePoI' of type 'System.Boolean' ...
+2026-02-23 23:08:09.449 +05:30 [DBG] Attempting to bind parameter 'includePoI' of type 'System.Boolean' using the name 'includePoI' in request data ...
+2026-02-23 23:08:09.452 +05:30 [DBG] Done attempting to bind parameter 'includePoI' of type 'System.Boolean'.
+2026-02-23 23:08:09.454 +05:30 [DBG] Done attempting to bind parameter 'includePoI' of type 'System.Boolean'.
+2026-02-23 23:08:09.456 +05:30 [DBG] Attempting to validate the bound parameter 'includePoI' of type 'System.Boolean' ...
+2026-02-23 23:08:09.459 +05:30 [DBG] Done attempting to validate the bound parameter 'includePoI' of type 'System.Boolean'.
+2026-02-23 23:08:09.501 +05:30 [DBG] Entity Framework Core 8.0.0 initialized 'CityInfoContext' using provider 'Microsoft.EntityFrameworkCore.Sqlite:8.0.0' with options: None
+2026-02-23 23:08:09.507 +05:30 [DBG] Creating DbConnection.
+2026-02-23 23:08:09.509 +05:30 [DBG] Created DbConnection. (1ms).
+2026-02-23 23:08:09.511 +05:30 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2026-02-23 23:08:09.514 +05:30 [DBG] Opened connection to database 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db'.
+2026-02-23 23:08:09.517 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-02-23 23:08:09.520 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (2ms).
+2026-02-23 23:08:09.523 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (6ms).
+2026-02-23 23:08:09.526 +05:30 [DBG] Executing DbCommand [Parameters=[@__cityId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "t"."Id", "t"."Description", "t"."Name", "p"."Id", "p"."CityId", "p"."Description", "p"."Name"
+FROM (
+    SELECT "c"."Id", "c"."Description", "c"."Name"
+    FROM "Cities" AS "c"
+    WHERE "c"."Id" = @__cityId_0
+    LIMIT 1
+) AS "t"
+LEFT JOIN "PointOfInterests" AS "p" ON "t"."Id" = "p"."CityId"
+ORDER BY "t"."Id"
+2026-02-23 23:08:09.530 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[@__cityId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "t"."Id", "t"."Description", "t"."Name", "p"."Id", "p"."CityId", "p"."Description", "p"."Name"
+FROM (
+    SELECT "c"."Id", "c"."Description", "c"."Name"
+    FROM "Cities" AS "c"
+    WHERE "c"."Id" = @__cityId_0
+    LIMIT 1
+) AS "t"
+LEFT JOIN "PointOfInterests" AS "p" ON "t"."Id" = "p"."CityId"
+ORDER BY "t"."Id"
+2026-02-23 23:08:09.532 +05:30 [DBG] Context 'CityInfoContext' started tracking 'City' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-23 23:08:09.534 +05:30 [DBG] Context 'CityInfoContext' started tracking 'PointOfInterest' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-23 23:08:09.536 +05:30 [DBG] Context 'CityInfoContext' started tracking 'PointOfInterest' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-23 23:08:09.538 +05:30 [DBG] Closing data reader to 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db'.
+2026-02-23 23:08:09.542 +05:30 [DBG] A data reader for 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db' is being disposed after spending 9ms reading results.
+2026-02-23 23:08:09.545 +05:30 [DBG] Closing connection to database 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db'.
+2026-02-23 23:08:09.547 +05:30 [DBG] Closed connection to database 'main' on server 'CityInfo.db' (2ms).
+2026-02-23 23:08:09.549 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.NewtonsoftJsonOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.XmlDataContractSerializerOutputFormatter"]
+2026-02-23 23:08:09.554 +05:30 [DBG] No information found on request to perform content negotiation.
+2026-02-23 23:08:09.555 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2026-02-23 23:08:09.558 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2026-02-23 23:08:09.559 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.NewtonsoftJsonOutputFormatter' and content type 'application/json' to write the response.
+2026-02-23 23:08:09.561 +05:30 [INF] Executing OkObjectResult, writing value of type 'CityInfo.API.Models.CityDto'.
+2026-02-23 23:08:09.564 +05:30 [INF] Executed action CityInfo.API.Controllers.CityController.GetCity (CityInfo.API) in 5558.7794ms
+2026-02-23 23:08:09.566 +05:30 [INF] Executed endpoint 'CityInfo.API.Controllers.CityController.GetCity (CityInfo.API)'
+2026-02-23 23:08:09.568 +05:30 [DBG] Connection id "0HNJJ08QLSM9J" completed keep alive response.
+2026-02-23 23:08:09.570 +05:30 [DBG] 'CityInfoContext' disposed.
+2026-02-23 23:08:09.571 +05:30 [DBG] Disposing connection to database 'main' on server 'CityInfo.db'.
+2026-02-23 23:08:09.574 +05:30 [DBG] Disposed connection to database 'main' on server 'CityInfo.db' (2ms).
+2026-02-23 23:08:09.577 +05:30 [INF] Request finished HTTP/1.1 GET https://localhost:7053/api/cities/1?includePoI=true - 200 85 application/json; charset=utf-8 5605.8672ms
+2026-02-23 23:08:43.871 +05:30 [INF] Request starting HTTP/1.1 GET https://localhost:7053/api/cities/2?includePoI=true - null null
+2026-02-23 23:08:43.875 +05:30 [DBG] 1 candidate(s) found for the request path '/api/cities/2'
+2026-02-23 23:08:43.879 +05:30 [DBG] Endpoint 'CityInfo.API.Controllers.CityController.GetCity (CityInfo.API)' with route pattern 'api/cities/{id}' is valid for the request path '/api/cities/2'
+2026-02-23 23:08:43.884 +05:30 [DBG] Request matched endpoint 'CityInfo.API.Controllers.CityController.GetCity (CityInfo.API)'
+2026-02-23 23:08:43.889 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-02-23 23:08:43.890 +05:30 [INF] Executing endpoint 'CityInfo.API.Controllers.CityController.GetCity (CityInfo.API)'
+2026-02-23 23:08:43.892 +05:30 [INF] Route matched with {action = "GetCity", controller = "City"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetCity(Int32, Boolean) on controller CityInfo.API.Controllers.CityController (CityInfo.API).
+2026-02-23 23:08:43.899 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-02-23 23:08:43.905 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-02-23 23:08:43.908 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-02-23 23:08:43.916 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-02-23 23:08:43.920 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-02-23 23:08:43.922 +05:30 [DBG] Executing controller factory for controller CityInfo.API.Controllers.CityController (CityInfo.API)
+2026-02-23 23:08:43.923 +05:30 [DBG] Executed controller factory for controller CityInfo.API.Controllers.CityController (CityInfo.API)
+2026-02-23 23:08:43.925 +05:30 [DBG] Attempting to bind parameter 'id' of type 'System.Int32' ...
+2026-02-23 23:08:43.929 +05:30 [DBG] Attempting to bind parameter 'id' of type 'System.Int32' using the name 'id' in request data ...
+2026-02-23 23:08:43.931 +05:30 [DBG] Done attempting to bind parameter 'id' of type 'System.Int32'.
+2026-02-23 23:08:43.933 +05:30 [DBG] Done attempting to bind parameter 'id' of type 'System.Int32'.
+2026-02-23 23:08:43.935 +05:30 [DBG] Attempting to validate the bound parameter 'id' of type 'System.Int32' ...
+2026-02-23 23:08:43.936 +05:30 [DBG] Done attempting to validate the bound parameter 'id' of type 'System.Int32'.
+2026-02-23 23:08:43.938 +05:30 [DBG] Attempting to bind parameter 'includePoI' of type 'System.Boolean' ...
+2026-02-23 23:08:43.939 +05:30 [DBG] Attempting to bind parameter 'includePoI' of type 'System.Boolean' using the name 'includePoI' in request data ...
+2026-02-23 23:08:43.941 +05:30 [DBG] Done attempting to bind parameter 'includePoI' of type 'System.Boolean'.
+2026-02-23 23:08:43.946 +05:30 [DBG] Done attempting to bind parameter 'includePoI' of type 'System.Boolean'.
+2026-02-23 23:08:43.948 +05:30 [DBG] Attempting to validate the bound parameter 'includePoI' of type 'System.Boolean' ...
+2026-02-23 23:08:43.950 +05:30 [DBG] Done attempting to validate the bound parameter 'includePoI' of type 'System.Boolean'.
+2026-02-23 23:08:43.953 +05:30 [DBG] Entity Framework Core 8.0.0 initialized 'CityInfoContext' using provider 'Microsoft.EntityFrameworkCore.Sqlite:8.0.0' with options: None
+2026-02-23 23:08:43.956 +05:30 [DBG] Creating DbConnection.
+2026-02-23 23:08:43.957 +05:30 [DBG] Created DbConnection. (1ms).
+2026-02-23 23:08:43.958 +05:30 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2026-02-23 23:08:43.963 +05:30 [DBG] Opened connection to database 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db'.
+2026-02-23 23:08:43.965 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-02-23 23:08:43.967 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (2ms).
+2026-02-23 23:08:43.969 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (3ms).
+2026-02-23 23:08:43.971 +05:30 [DBG] Executing DbCommand [Parameters=[@__cityId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "t"."Id", "t"."Description", "t"."Name", "p"."Id", "p"."CityId", "p"."Description", "p"."Name"
+FROM (
+    SELECT "c"."Id", "c"."Description", "c"."Name"
+    FROM "Cities" AS "c"
+    WHERE "c"."Id" = @__cityId_0
+    LIMIT 1
+) AS "t"
+LEFT JOIN "PointOfInterests" AS "p" ON "t"."Id" = "p"."CityId"
+ORDER BY "t"."Id"
+2026-02-23 23:08:43.974 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[@__cityId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "t"."Id", "t"."Description", "t"."Name", "p"."Id", "p"."CityId", "p"."Description", "p"."Name"
+FROM (
+    SELECT "c"."Id", "c"."Description", "c"."Name"
+    FROM "Cities" AS "c"
+    WHERE "c"."Id" = @__cityId_0
+    LIMIT 1
+) AS "t"
+LEFT JOIN "PointOfInterests" AS "p" ON "t"."Id" = "p"."CityId"
+ORDER BY "t"."Id"
+2026-02-23 23:08:43.979 +05:30 [DBG] Context 'CityInfoContext' started tracking 'City' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-23 23:08:43.982 +05:30 [DBG] Context 'CityInfoContext' started tracking 'PointOfInterest' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-23 23:08:43.984 +05:30 [DBG] Context 'CityInfoContext' started tracking 'PointOfInterest' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-23 23:08:43.986 +05:30 [DBG] Closing data reader to 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db'.
+2026-02-23 23:08:43.988 +05:30 [DBG] A data reader for 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db' is being disposed after spending 9ms reading results.
+2026-02-23 23:08:43.989 +05:30 [DBG] Closing connection to database 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db'.
+2026-02-23 23:08:43.991 +05:30 [DBG] Closed connection to database 'main' on server 'CityInfo.db' (1ms).
+2026-02-23 23:08:43.993 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.NewtonsoftJsonOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.XmlDataContractSerializerOutputFormatter"]
+2026-02-23 23:08:43.998 +05:30 [DBG] No information found on request to perform content negotiation.
+2026-02-23 23:08:43.999 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2026-02-23 23:08:43.999 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2026-02-23 23:08:44.000 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.NewtonsoftJsonOutputFormatter' and content type 'application/json' to write the response.
+2026-02-23 23:08:44.001 +05:30 [INF] Executing OkObjectResult, writing value of type 'CityInfo.API.Models.CityDto'.
+2026-02-23 23:08:44.003 +05:30 [INF] Executed action CityInfo.API.Controllers.CityController.GetCity (CityInfo.API) in 81.8398ms
+2026-02-23 23:08:44.006 +05:30 [INF] Executed endpoint 'CityInfo.API.Controllers.CityController.GetCity (CityInfo.API)'
+2026-02-23 23:08:44.007 +05:30 [DBG] Connection id "0HNJJ08QLSM9J" completed keep alive response.
+2026-02-23 23:08:44.009 +05:30 [DBG] 'CityInfoContext' disposed.
+2026-02-23 23:08:44.011 +05:30 [DBG] Disposing connection to database 'main' on server 'CityInfo.db'.
+2026-02-23 23:08:44.013 +05:30 [DBG] Disposed connection to database 'main' on server 'CityInfo.db' (2ms).
+2026-02-23 23:08:44.015 +05:30 [INF] Request finished HTTP/1.1 GET https://localhost:7053/api/cities/2?includePoI=true - 200 89 application/json; charset=utf-8 144.4784ms
+2026-02-23 23:08:52.841 +05:30 [DBG] Connection id "0HNJJ08QLSM9H" received FIN.
+2026-02-23 23:08:52.863 +05:30 [DBG] Connection id "0HNJJ08QLSM9H" is closed. The last processed stream ID was 7.
+2026-02-23 23:08:52.864 +05:30 [DBG] The connection queue processing loop for 0HNJJ08QLSM9H completed.
+2026-02-23 23:08:52.874 +05:30 [DBG] Connection id "0HNJJ08QLSM9H" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-02-23 23:08:52.913 +05:30 [DBG] Connection id "0HNJJ08QLSM9H" stopped.
+2026-02-23 23:09:39.307 +05:30 [INF] Request starting HTTP/1.1 GET https://localhost:7053/api/cities/2?includePoI=true - null null
+2026-02-23 23:09:39.319 +05:30 [DBG] 1 candidate(s) found for the request path '/api/cities/2'
+2026-02-23 23:09:39.322 +05:30 [DBG] Endpoint 'CityInfo.API.Controllers.CityController.GetCity (CityInfo.API)' with route pattern 'api/cities/{id}' is valid for the request path '/api/cities/2'
+2026-02-23 23:09:39.330 +05:30 [DBG] Request matched endpoint 'CityInfo.API.Controllers.CityController.GetCity (CityInfo.API)'
+2026-02-23 23:09:39.332 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-02-23 23:09:39.334 +05:30 [INF] Executing endpoint 'CityInfo.API.Controllers.CityController.GetCity (CityInfo.API)'
+2026-02-23 23:09:39.336 +05:30 [INF] Route matched with {action = "GetCity", controller = "City"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetCity(Int32, Boolean) on controller CityInfo.API.Controllers.CityController (CityInfo.API).
+2026-02-23 23:09:39.340 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-02-23 23:09:39.343 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-02-23 23:09:39.348 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-02-23 23:09:39.352 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-02-23 23:09:39.355 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-02-23 23:09:39.358 +05:30 [DBG] Executing controller factory for controller CityInfo.API.Controllers.CityController (CityInfo.API)
+2026-02-23 23:09:39.361 +05:30 [DBG] Executed controller factory for controller CityInfo.API.Controllers.CityController (CityInfo.API)
+2026-02-23 23:09:39.373 +05:30 [DBG] Attempting to bind parameter 'id' of type 'System.Int32' ...
+2026-02-23 23:09:39.377 +05:30 [DBG] Attempting to bind parameter 'id' of type 'System.Int32' using the name 'id' in request data ...
+2026-02-23 23:09:39.388 +05:30 [DBG] Done attempting to bind parameter 'id' of type 'System.Int32'.
+2026-02-23 23:09:39.390 +05:30 [DBG] Done attempting to bind parameter 'id' of type 'System.Int32'.
+2026-02-23 23:09:39.393 +05:30 [DBG] Attempting to validate the bound parameter 'id' of type 'System.Int32' ...
+2026-02-23 23:09:39.397 +05:30 [DBG] Done attempting to validate the bound parameter 'id' of type 'System.Int32'.
+2026-02-23 23:09:39.399 +05:30 [DBG] Attempting to bind parameter 'includePoI' of type 'System.Boolean' ...
+2026-02-23 23:09:39.402 +05:30 [DBG] Attempting to bind parameter 'includePoI' of type 'System.Boolean' using the name 'includePoI' in request data ...
+2026-02-23 23:09:39.404 +05:30 [DBG] Done attempting to bind parameter 'includePoI' of type 'System.Boolean'.
+2026-02-23 23:09:39.407 +05:30 [DBG] Done attempting to bind parameter 'includePoI' of type 'System.Boolean'.
+2026-02-23 23:09:39.409 +05:30 [DBG] Attempting to validate the bound parameter 'includePoI' of type 'System.Boolean' ...
+2026-02-23 23:09:39.412 +05:30 [DBG] Done attempting to validate the bound parameter 'includePoI' of type 'System.Boolean'.
+2026-02-23 23:09:39.415 +05:30 [DBG] Entity Framework Core 8.0.0 initialized 'CityInfoContext' using provider 'Microsoft.EntityFrameworkCore.Sqlite:8.0.0' with options: None
+2026-02-23 23:09:39.421 +05:30 [DBG] Creating DbConnection.
+2026-02-23 23:09:39.423 +05:30 [DBG] Created DbConnection. (2ms).
+2026-02-23 23:09:39.425 +05:30 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2026-02-23 23:09:39.429 +05:30 [DBG] Opened connection to database 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db'.
+2026-02-23 23:09:39.431 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-02-23 23:09:39.433 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (1ms).
+2026-02-23 23:09:39.436 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (4ms).
+2026-02-23 23:09:39.438 +05:30 [DBG] Executing DbCommand [Parameters=[@__cityId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "t"."Id", "t"."Description", "t"."Name", "p"."Id", "p"."CityId", "p"."Description", "p"."Name"
+FROM (
+    SELECT "c"."Id", "c"."Description", "c"."Name"
+    FROM "Cities" AS "c"
+    WHERE "c"."Id" = @__cityId_0
+    LIMIT 1
+) AS "t"
+LEFT JOIN "PointOfInterests" AS "p" ON "t"."Id" = "p"."CityId"
+ORDER BY "t"."Id"
+2026-02-23 23:09:39.441 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[@__cityId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "t"."Id", "t"."Description", "t"."Name", "p"."Id", "p"."CityId", "p"."Description", "p"."Name"
+FROM (
+    SELECT "c"."Id", "c"."Description", "c"."Name"
+    FROM "Cities" AS "c"
+    WHERE "c"."Id" = @__cityId_0
+    LIMIT 1
+) AS "t"
+LEFT JOIN "PointOfInterests" AS "p" ON "t"."Id" = "p"."CityId"
+ORDER BY "t"."Id"
+2026-02-23 23:09:39.445 +05:30 [DBG] Context 'CityInfoContext' started tracking 'City' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-23 23:09:39.448 +05:30 [DBG] Context 'CityInfoContext' started tracking 'PointOfInterest' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-23 23:09:39.451 +05:30 [DBG] Context 'CityInfoContext' started tracking 'PointOfInterest' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-23 23:09:39.454 +05:30 [DBG] Closing data reader to 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db'.
+2026-02-23 23:09:39.457 +05:30 [DBG] A data reader for 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db' is being disposed after spending 12ms reading results.
+2026-02-23 23:09:39.460 +05:30 [DBG] Closing connection to database 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db'.
+2026-02-23 23:09:39.463 +05:30 [DBG] Closed connection to database 'main' on server 'CityInfo.db' (3ms).
+2026-02-23 23:11:02.462 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.NewtonsoftJsonOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.XmlDataContractSerializerOutputFormatter"]
+2026-02-23 23:11:02.472 +05:30 [DBG] No information found on request to perform content negotiation.
+2026-02-23 23:11:02.474 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2026-02-23 23:11:02.475 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2026-02-23 23:11:02.477 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.NewtonsoftJsonOutputFormatter' and content type 'application/json' to write the response.
+2026-02-23 23:11:02.480 +05:30 [INF] Executing OkObjectResult, writing value of type 'CityInfo.API.Models.CityDto'.
+2026-02-23 23:11:02.483 +05:30 [INF] Executed action CityInfo.API.Controllers.CityController.GetCity (CityInfo.API) in 83126.7456ms
+2026-02-23 23:11:02.495 +05:30 [INF] Executed endpoint 'CityInfo.API.Controllers.CityController.GetCity (CityInfo.API)'
+2026-02-23 23:11:02.501 +05:30 [DBG] Connection id "0HNJJ08QLSM9J" completed keep alive response.
+2026-02-23 23:11:02.503 +05:30 [DBG] 'CityInfoContext' disposed.
+2026-02-23 23:11:02.505 +05:30 [DBG] Disposing connection to database 'main' on server 'CityInfo.db'.
+2026-02-23 23:11:02.507 +05:30 [DBG] Disposed connection to database 'main' on server 'CityInfo.db' (2ms).
+2026-02-23 23:11:02.510 +05:30 [INF] Request finished HTTP/1.1 GET https://localhost:7053/api/cities/2?includePoI=true - 200 89 application/json; charset=utf-8 83203.7112ms
+2026-02-23 23:13:07.890 +05:30 [DBG] Connection id "0HNJJ08QLSM9K" received FIN.
+2026-02-23 23:13:07.919 +05:30 [DBG] Connection id "0HNJJ08QLSM9K" accepted.
+2026-02-23 23:13:07.922 +05:30 [DBG] Connection id "0HNJJ08QLSM9K" started.
+2026-02-23 23:13:07.933 +05:30 [DBG] Connection id "0HNJJ08QLSM9L" accepted.
+2026-02-23 23:13:07.937 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-02-23 23:13:07.938 +05:30 [DBG] Connection id "0HNJJ08QLSM9L" started.
+2026-02-23 23:13:07.942 +05:30 [DBG] Connection id "0HNJJ08QLSM9K" stopped.
+2026-02-23 23:13:07.945 +05:30 [DBG] Connection id "0HNJJ08QLSM9K" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-02-23 23:13:07.949 +05:30 [DBG] Connection 0HNJJ08QLSM9L established using the following protocol: "Tls13"
+2026-02-23 23:13:07.951 +05:30 [INF] Request starting HTTP/1.1 GET https://localhost:7053/api/cities/2?includePoI=true - null null
+2026-02-23 23:13:07.957 +05:30 [DBG] 1 candidate(s) found for the request path '/api/cities/2'
+2026-02-23 23:13:07.959 +05:30 [DBG] Endpoint 'CityInfo.API.Controllers.CityController.GetCity (CityInfo.API)' with route pattern 'api/cities/{id}' is valid for the request path '/api/cities/2'
+2026-02-23 23:13:07.962 +05:30 [DBG] Request matched endpoint 'CityInfo.API.Controllers.CityController.GetCity (CityInfo.API)'
+2026-02-23 23:13:07.963 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-02-23 23:13:07.964 +05:30 [INF] Executing endpoint 'CityInfo.API.Controllers.CityController.GetCity (CityInfo.API)'
+2026-02-23 23:13:07.967 +05:30 [INF] Route matched with {action = "GetCity", controller = "City"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetCity(Int32, Boolean) on controller CityInfo.API.Controllers.CityController (CityInfo.API).
+2026-02-23 23:13:07.969 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-02-23 23:13:07.972 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-02-23 23:13:07.975 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-02-23 23:13:07.977 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-02-23 23:13:07.978 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-02-23 23:13:07.980 +05:30 [DBG] Executing controller factory for controller CityInfo.API.Controllers.CityController (CityInfo.API)
+2026-02-23 23:13:07.982 +05:30 [DBG] Executed controller factory for controller CityInfo.API.Controllers.CityController (CityInfo.API)
+2026-02-23 23:13:07.985 +05:30 [DBG] Attempting to bind parameter 'id' of type 'System.Int32' ...
+2026-02-23 23:13:07.987 +05:30 [DBG] Attempting to bind parameter 'id' of type 'System.Int32' using the name 'id' in request data ...
+2026-02-23 23:13:07.990 +05:30 [DBG] Done attempting to bind parameter 'id' of type 'System.Int32'.
+2026-02-23 23:13:07.992 +05:30 [DBG] Done attempting to bind parameter 'id' of type 'System.Int32'.
+2026-02-23 23:13:07.994 +05:30 [DBG] Attempting to validate the bound parameter 'id' of type 'System.Int32' ...
+2026-02-23 23:13:07.995 +05:30 [DBG] Done attempting to validate the bound parameter 'id' of type 'System.Int32'.
+2026-02-23 23:13:07.997 +05:30 [DBG] Attempting to bind parameter 'includePoI' of type 'System.Boolean' ...
+2026-02-23 23:13:08.000 +05:30 [DBG] Attempting to bind parameter 'includePoI' of type 'System.Boolean' using the name 'includePoI' in request data ...
+2026-02-23 23:13:08.002 +05:30 [DBG] Done attempting to bind parameter 'includePoI' of type 'System.Boolean'.
+2026-02-23 23:13:08.005 +05:30 [DBG] Done attempting to bind parameter 'includePoI' of type 'System.Boolean'.
+2026-02-23 23:13:08.007 +05:30 [DBG] Attempting to validate the bound parameter 'includePoI' of type 'System.Boolean' ...
+2026-02-23 23:13:08.010 +05:30 [DBG] Done attempting to validate the bound parameter 'includePoI' of type 'System.Boolean'.
+2026-02-23 23:13:08.014 +05:30 [DBG] Entity Framework Core 8.0.0 initialized 'CityInfoContext' using provider 'Microsoft.EntityFrameworkCore.Sqlite:8.0.0' with options: None
+2026-02-23 23:13:08.018 +05:30 [DBG] Creating DbConnection.
+2026-02-23 23:13:08.022 +05:30 [DBG] Created DbConnection. (4ms).
+2026-02-23 23:13:08.026 +05:30 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2026-02-23 23:13:08.029 +05:30 [DBG] Opened connection to database 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db'.
+2026-02-23 23:13:08.032 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-02-23 23:13:08.035 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (2ms).
+2026-02-23 23:13:08.039 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (6ms).
+2026-02-23 23:13:08.041 +05:30 [DBG] Executing DbCommand [Parameters=[@__cityId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "t"."Id", "t"."Description", "t"."Name", "p"."Id", "p"."CityId", "p"."Description", "p"."Name"
+FROM (
+    SELECT "c"."Id", "c"."Description", "c"."Name"
+    FROM "Cities" AS "c"
+    WHERE "c"."Id" = @__cityId_0
+    LIMIT 1
+) AS "t"
+LEFT JOIN "PointOfInterests" AS "p" ON "t"."Id" = "p"."CityId"
+ORDER BY "t"."Id"
+2026-02-23 23:13:08.050 +05:30 [INF] Executed DbCommand (9ms) [Parameters=[@__cityId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "t"."Id", "t"."Description", "t"."Name", "p"."Id", "p"."CityId", "p"."Description", "p"."Name"
+FROM (
+    SELECT "c"."Id", "c"."Description", "c"."Name"
+    FROM "Cities" AS "c"
+    WHERE "c"."Id" = @__cityId_0
+    LIMIT 1
+) AS "t"
+LEFT JOIN "PointOfInterests" AS "p" ON "t"."Id" = "p"."CityId"
+ORDER BY "t"."Id"
+2026-02-23 23:13:08.055 +05:30 [DBG] Context 'CityInfoContext' started tracking 'City' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-23 23:13:08.057 +05:30 [DBG] Context 'CityInfoContext' started tracking 'PointOfInterest' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-23 23:13:08.060 +05:30 [DBG] Context 'CityInfoContext' started tracking 'PointOfInterest' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-23 23:13:08.063 +05:30 [DBG] Closing data reader to 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db'.
+2026-02-23 23:13:08.065 +05:30 [DBG] A data reader for 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db' is being disposed after spending 9ms reading results.
+2026-02-23 23:13:08.068 +05:30 [DBG] Closing connection to database 'main' on server 'C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API\CityInfo.db'.
+2026-02-23 23:13:08.069 +05:30 [DBG] Closed connection to database 'main' on server 'CityInfo.db' (1ms).
+2026-02-23 23:13:53.283 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.NewtonsoftJsonOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.XmlDataContractSerializerOutputFormatter"]
+2026-02-23 23:13:53.301 +05:30 [DBG] No information found on request to perform content negotiation.
+2026-02-23 23:13:53.303 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2026-02-23 23:13:53.305 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2026-02-23 23:13:53.307 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.NewtonsoftJsonOutputFormatter' and content type 'application/json' to write the response.
+2026-02-23 23:13:53.310 +05:30 [INF] Executing OkObjectResult, writing value of type 'CityInfo.API.Models.CityDto'.
+2026-02-23 23:13:53.313 +05:30 [INF] Executed action CityInfo.API.Controllers.CityController.GetCity (CityInfo.API) in 45333.7551ms
+2026-02-23 23:13:53.317 +05:30 [INF] Executed endpoint 'CityInfo.API.Controllers.CityController.GetCity (CityInfo.API)'
+2026-02-23 23:13:53.320 +05:30 [DBG] Connection id "0HNJJ08QLSM9L" completed keep alive response.
+2026-02-23 23:13:53.323 +05:30 [DBG] 'CityInfoContext' disposed.
+2026-02-23 23:13:53.325 +05:30 [DBG] Disposing connection to database 'main' on server 'CityInfo.db'.
+2026-02-23 23:13:53.329 +05:30 [DBG] Disposed connection to database 'main' on server 'CityInfo.db' (3ms).
+2026-02-23 23:13:53.332 +05:30 [INF] Request finished HTTP/1.1 GET https://localhost:7053/api/cities/2?includePoI=true - 200 89 application/json; charset=utf-8 45381.137ms

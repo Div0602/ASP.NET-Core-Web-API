@@ -1,0 +1,154 @@
+2026-02-26 01:02:18.870 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.NewtonsoftJsonOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.XmlDataContractSerializerOutputFormatter"]
+2026-02-26 01:02:18.915 +05:30 [DBG] No information found on request to perform content negotiation.
+2026-02-26 01:02:18.916 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2026-02-26 01:02:18.918 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2026-02-26 01:02:18.919 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter' and content type 'text/plain' to write the response.
+2026-02-26 01:02:18.921 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.String'.
+2026-02-26 01:02:18.924 +05:30 [INF] Executed action CityInfo.API.Controllers.AuthenticationController.Authenticate (CityInfo.API) in 5981672.2362ms
+2026-02-26 01:02:18.925 +05:30 [INF] Executed endpoint 'CityInfo.API.Controllers.AuthenticationController.Authenticate (CityInfo.API)'
+2026-02-26 01:02:18.927 +05:30 [DBG] Connection id "0HNJKCJ7B06GG" completed keep alive response.
+2026-02-26 01:02:18.929 +05:30 [INF] Request finished HTTP/1.1 POST https://localhost:7053/api/authentication/authenticate - 200 null text/plain; charset=utf-8 5981710.7371ms
+2026-02-26 01:06:39.150 +05:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2026-02-26 01:06:39.284 +05:30 [DBG] Hosting starting
+2026-02-26 01:06:39.313 +05:30 [INF] User profile is available. Using 'C:\Users\divyansh.tripathi\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-02-26 01:06:39.319 +05:30 [DBG] Reading data from file 'C:\Users\divyansh.tripathi\AppData\Local\ASP.NET\DataProtection-Keys\key-222be68e-f68a-4bf5-8f19-30373c4f0610.xml'.
+2026-02-26 01:06:39.352 +05:30 [DBG] Reading data from file 'C:\Users\divyansh.tripathi\AppData\Local\ASP.NET\DataProtection-Keys\key-ac90e09e-4822-4122-abbe-6b635d958f3c.xml'.
+2026-02-26 01:06:39.382 +05:30 [DBG] Reading data from file 'C:\Users\divyansh.tripathi\AppData\Local\ASP.NET\DataProtection-Keys\key-c1a218cc-1e45-4cc9-b02e-2fffca6deeca.xml'.
+2026-02-26 01:06:39.420 +05:30 [DBG] Reading data from file 'C:\Users\divyansh.tripathi\AppData\Local\ASP.NET\DataProtection-Keys\key-c890ada1-cfef-41e4-8e55-3172c2de7f1d.xml'.
+2026-02-26 01:06:39.466 +05:30 [DBG] Reading data from file 'C:\Users\divyansh.tripathi\AppData\Local\ASP.NET\DataProtection-Keys\key-f0d58861-e38c-4d2f-9f9f-6a9c4ec62a11.xml'.
+2026-02-26 01:06:39.519 +05:30 [DBG] Found key {222be68e-f68a-4bf5-8f19-30373c4f0610}.
+2026-02-26 01:06:39.523 +05:30 [DBG] Found key {ac90e09e-4822-4122-abbe-6b635d958f3c}.
+2026-02-26 01:06:39.525 +05:30 [DBG] Found key {c1a218cc-1e45-4cc9-b02e-2fffca6deeca}.
+2026-02-26 01:06:39.526 +05:30 [DBG] Found key {c890ada1-cfef-41e4-8e55-3172c2de7f1d}.
+2026-02-26 01:06:39.528 +05:30 [DBG] Found key {f0d58861-e38c-4d2f-9f9f-6a9c4ec62a11}.
+2026-02-26 01:06:39.538 +05:30 [DBG] Considering key {c1a218cc-1e45-4cc9-b02e-2fffca6deeca} with expiration date 2026-05-26 11:40:40Z as default key.
+2026-02-26 01:06:39.543 +05:30 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2026-02-26 01:06:39.548 +05:30 [DBG] Decrypting secret element using Windows DPAPI.
+2026-02-26 01:06:39.552 +05:30 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2026-02-26 01:06:39.557 +05:30 [DBG] Opening CNG algorithm 'AES' from provider 'null' with chaining mode CBC.
+2026-02-26 01:06:39.560 +05:30 [DBG] Opening CNG algorithm 'SHA256' from provider 'null' with HMAC.
+2026-02-26 01:06:39.564 +05:30 [DBG] Using key {c1a218cc-1e45-4cc9-b02e-2fffca6deeca} as the default key.
+2026-02-26 01:06:39.568 +05:30 [DBG] Key ring with default key {c1a218cc-1e45-4cc9-b02e-2fffca6deeca} was loaded during application startup.
+2026-02-26 01:06:39.895 +05:30 [INF] Now listening on: https://localhost:7053
+2026-02-26 01:06:39.897 +05:30 [INF] Now listening on: http://localhost:5171
+2026-02-26 01:06:39.900 +05:30 [DBG] Loaded hosting startup assembly CityInfo.API
+2026-02-26 01:06:39.901 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.ApiEndpointDiscovery
+2026-02-26 01:06:39.901 +05:30 [DBG] Connection id "0HNJKKKP84K4K" accepted.
+2026-02-26 01:06:39.903 +05:30 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2026-02-26 01:06:39.905 +05:30 [DBG] Connection id "0HNJKKKP84K4K" started.
+2026-02-26 01:06:39.906 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2026-02-26 01:06:39.908 +05:30 [DBG] Connection id "0HNJKKKP84K4L" accepted.
+2026-02-26 01:06:39.912 +05:30 [DBG] Connection id "0HNJKKKP84K4L" started.
+2026-02-26 01:06:39.942 +05:30 [DBG] Connection id "0HNJKKKP84K4K" received FIN.
+2026-02-26 01:06:39.942 +05:30 [DBG] Connection id "0HNJKKKP84K4L" received FIN.
+2026-02-26 01:06:39.953 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-02-26 01:06:39.953 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-02-26 01:06:40.003 +05:30 [DBG] Connection id "0HNJKKKP84K4K" stopped.
+2026-02-26 01:06:40.003 +05:30 [DBG] Connection id "0HNJKKKP84K4L" stopped.
+2026-02-26 01:06:40.005 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-26 01:06:40.017 +05:30 [DBG] Connection id "0HNJKKKP84K4K" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-02-26 01:06:40.017 +05:30 [DBG] Connection id "0HNJKKKP84K4L" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-02-26 01:06:40.018 +05:30 [INF] Hosting environment: Development
+2026-02-26 01:06:40.025 +05:30 [INF] Content root path: C:\Users\divyansh.tripathi\Downloads\TrainingCourses\ASP.NET\CityInfo\CityInfo.API
+2026-02-26 01:06:40.028 +05:30 [DBG] Hosting started
+2026-02-26 01:06:40.663 +05:30 [DBG] Connection id "0HNJKKKP84K4M" accepted.
+2026-02-26 01:06:40.667 +05:30 [DBG] Connection id "0HNJKKKP84K4M" started.
+2026-02-26 01:06:40.736 +05:30 [DBG] Connection 0HNJKKKP84K4M established using the following protocol: "Tls13"
+2026-02-26 01:06:40.808 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7053/swagger/index.html - null null
+2026-02-26 01:06:41.083 +05:30 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2026-02-26 01:06:41.181 +05:30 [DBG] Response markup is scheduled to include Browser Link script injection.
+2026-02-26 01:06:41.185 +05:30 [DBG] Response markup is scheduled to include browser refresh script injection.
+2026-02-26 01:06:41.212 +05:30 [DBG] Response markup was updated to include Browser Link script injection.
+2026-02-26 01:06:41.217 +05:30 [DBG] Response markup was updated to include browser refresh script injection.
+2026-02-26 01:06:41.235 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7053/swagger/index.html - 200 null text/html;charset=utf-8 431.6353ms
+2026-02-26 01:06:41.299 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7053/_framework/aspnetcore-browser-refresh.js - null null
+2026-02-26 01:06:41.325 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7053/_vs/browserLink - null null
+2026-02-26 01:06:41.340 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7053/_framework/aspnetcore-browser-refresh.js - 200 13760 application/javascript; charset=utf-8 40.8555ms
+2026-02-26 01:06:41.455 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7053/_vs/browserLink - 200 null text/javascript; charset=UTF-8 131.3851ms
+2026-02-26 01:06:41.547 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7053/swagger/v1/swagger.json - null null
+2026-02-26 01:06:41.562 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+System.ArgumentNullException: Value cannot be null. (Parameter 'input')
+   at System.Text.RegularExpressions.ThrowHelper.ThrowArgumentNullException(ExceptionArgument arg)
+   at System.Text.RegularExpressions.Regex.Match(String input)
+   at Microsoft.AspNetCore.Mvc.ApiVersion.Parse(String text)
+   at System.Linq.Enumerable.SelectArrayIterator`2.MoveNext()
+   at System.Collections.Generic.HashSet`1.UnionWith(IEnumerable`1 other)
+   at System.Collections.Generic.HashSet`1..ctor(IEnumerable`1 collection, IEqualityComparer`1 comparer)
+   at System.Linq.Enumerable.DistinctIterator`1.ToArray()
+   at Microsoft.AspNetCore.Mvc.CollectionExtensions.ToSortedReadOnlyList[T](IEnumerable`1 sequence)
+   at Microsoft.AspNetCore.Mvc.Versioning.ApiVersionsBaseAttribute.<>c__DisplayClass5_0.<.ctor>b__1()
+   at System.Lazy`1.ViaFactory(LazyThreadSafetyMode mode)
+   at System.Lazy`1.ExecutionAndPublication(LazyHelper executionAndPublication, Boolean useDefaultConstructor)
+   at System.Lazy`1.CreateValue()
+   at Microsoft.AspNetCore.Mvc.Versioning.ApiVersionsBaseAttribute.get_Versions()
+   at Microsoft.AspNetCore.Mvc.Versioning.ApiVersionsBaseAttribute.<>c__DisplayClass5_0.<.ctor>b__0()
+   at System.Lazy`1.ViaFactory(LazyThreadSafetyMode mode)
+   at System.Lazy`1.ExecutionAndPublication(LazyHelper executionAndPublication, Boolean useDefaultConstructor)
+   at System.Lazy`1.CreateValue()
+   at Microsoft.AspNetCore.Mvc.Versioning.ApiVersionsBaseAttribute.GetHashCode()
+   at Microsoft.AspNetCore.Mvc.ApiVersionAttribute.GetHashCode()
+   at System.Collections.Generic.HashSet`1.AddIfNotPresent(T value, Int32& location)
+   at System.Collections.Generic.HashSet`1.UnionWith(IEnumerable`1 other)
+   at System.Linq.Enumerable.UnionIterator`1.FillSet()
+   at System.Linq.Enumerable.UnionIterator`1.ToList()
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.<>c__DisplayClass8_0.<GetSwaggerDocumentWithoutFilters>b__2(ApiDescription apiDesc)
+   at System.Linq.Enumerable.WhereEnumerableIterator`1.ToArray()
+   at System.Linq.Buffer`1..ctor(IEnumerable`1 source)
+   at System.Linq.OrderedEnumerable`1.GetEnumerator()+MoveNext()
+   at System.Linq.Lookup`2.Create(IEnumerable`1 source, Func`2 keySelector, IEqualityComparer`1 comparer)
+   at System.Linq.GroupedEnumerable`2.GetEnumerator()
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePaths(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerDocumentWithoutFilters(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-02-26 01:06:41.604 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7053/swagger/v1/swagger.json - 500 null text/plain; charset=utf-8 57.6588ms
+2026-02-26 01:06:45.918 +05:30 [DBG] Connection id "0HNJKKKP84K4N" accepted.
+2026-02-26 01:06:45.918 +05:30 [DBG] Connection id "0HNJKKKP84K4N" received FIN.
+2026-02-26 01:06:45.922 +05:30 [DBG] Connection id "0HNJKKKP84K4N" started.
+2026-02-26 01:06:45.924 +05:30 [DBG] Connection id "0HNJKKKP84K4O" accepted.
+2026-02-26 01:06:45.929 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-02-26 01:06:45.930 +05:30 [DBG] Connection id "0HNJKKKP84K4O" started.
+2026-02-26 01:06:45.934 +05:30 [DBG] Connection id "0HNJKKKP84K4N" stopped.
+2026-02-26 01:06:45.938 +05:30 [DBG] Connection id "0HNJKKKP84K4N" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-02-26 01:06:45.944 +05:30 [DBG] Connection 0HNJKKKP84K4O established using the following protocol: "Tls13"
+2026-02-26 01:06:45.953 +05:30 [INF] Request starting HTTP/1.1 POST https://localhost:7053/api/authentication/authenticate - application/json 74
+2026-02-26 01:06:45.971 +05:30 [DBG] POST requests are not supported
+2026-02-26 01:06:46.037 +05:30 [DBG] 1 candidate(s) found for the request path '/api/authentication/authenticate'
+2026-02-26 01:06:46.047 +05:30 [DBG] Endpoint 'CityInfo.API.Controllers.AuthenticationController.Authenticate (CityInfo.API)' with route pattern 'api/authentication/authenticate' is valid for the request path '/api/authentication/authenticate'
+2026-02-26 01:06:46.052 +05:30 [DBG] Request matched endpoint 'CityInfo.API.Controllers.AuthenticationController.Authenticate (CityInfo.API)'
+2026-02-26 01:06:46.152 +05:30 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2026-02-26 01:06:46.158 +05:30 [INF] Executing endpoint 'CityInfo.API.Controllers.AuthenticationController.Authenticate (CityInfo.API)'
+2026-02-26 01:06:46.192 +05:30 [INF] Route matched with {action = "Authenticate", controller = "Authentication"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.String] Authenticate(AuthenticationRequestBody) on controller CityInfo.API.Controllers.AuthenticationController (CityInfo.API).
+2026-02-26 01:06:46.196 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-02-26 01:06:46.199 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-02-26 01:06:46.202 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-02-26 01:06:46.206 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-02-26 01:06:46.208 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-02-26 01:06:46.212 +05:30 [DBG] Executing controller factory for controller CityInfo.API.Controllers.AuthenticationController (CityInfo.API)
+2026-02-26 01:06:46.215 +05:30 [DBG] Executed controller factory for controller CityInfo.API.Controllers.AuthenticationController (CityInfo.API)
+2026-02-26 01:06:46.221 +05:30 [DBG] Attempting to bind parameter 'authreqbody' of type 'CityInfo.API.Controllers.AuthenticationController+AuthenticationRequestBody' ...
+2026-02-26 01:06:46.226 +05:30 [DBG] Attempting to bind parameter 'authreqbody' of type 'CityInfo.API.Controllers.AuthenticationController+AuthenticationRequestBody' using the name '' in request data ...
+2026-02-26 01:06:46.230 +05:30 [DBG] Rejected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.NewtonsoftJsonPatchInputFormatter' for content type 'application/json'.
+2026-02-26 01:06:46.233 +05:30 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.NewtonsoftJsonInputFormatter' for content type 'application/json'.
+2026-02-26 01:06:46.242 +05:30 [DBG] Connection id "0HNJKKKP84K4O", Request id "0HNJKKKP84K4O:00000001": started reading request body.
+2026-02-26 01:06:46.245 +05:30 [DBG] Connection id "0HNJKKKP84K4O", Request id "0HNJKKKP84K4O:00000001": done reading request body.
+2026-02-26 01:06:46.375 +05:30 [DBG] Done attempting to bind parameter 'authreqbody' of type 'CityInfo.API.Controllers.AuthenticationController+AuthenticationRequestBody'.
+2026-02-26 01:06:46.379 +05:30 [DBG] Done attempting to bind parameter 'authreqbody' of type 'CityInfo.API.Controllers.AuthenticationController+AuthenticationRequestBody'.
+2026-02-26 01:06:46.382 +05:30 [DBG] Attempting to validate the bound parameter 'authreqbody' of type 'CityInfo.API.Controllers.AuthenticationController+AuthenticationRequestBody' ...
+2026-02-26 01:06:46.403 +05:30 [DBG] Done attempting to validate the bound parameter 'authreqbody' of type 'CityInfo.API.Controllers.AuthenticationController+AuthenticationRequestBody'.
